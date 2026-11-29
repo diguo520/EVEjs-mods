@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-bastion-10s/releases/download/v1.0.10/evejs-bastion-10s-1.0.10.zip"
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-bastion-10s/releases/download/v1.0.12/evejs-bastion-10s-1.0.12.zip"
     }
   ],
   "id": "evejs-bastion-10s",
-  "publishedAt": "2026-11-28",
+  "publishedAt": "2026-11-29",
   "schemaVersion": 1,
-  "sha256": "b14fe9131241b0c855796bc082a9fbca1220e3b9b837dd96845ff5191de638d5",
-  "sizeBytes": 34786,
+  "sha256": "72e547bea9ee2815639cab8bb3824da59d44100bda7c1fa2600c13af36cbc8b7",
+  "sizeBytes": 35400,
   "source": "moyuxitypebigFatfish/evejs-mod-evejs-bastion-10s",
-  "submittedAt": "2026-11-28T12:56:29.011Z",
-  "version": "1.0.10"
+  "submittedAt": "2026-11-29T12:24:45.288Z",
+  "version": "1.0.12"
 }
