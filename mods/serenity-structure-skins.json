@@ -1,0 +1,24 @@
+{
+  "author": {
+    "id": "au-mvdfee9me05u",
+    "keyId": "0f5102b5a107",
+    "name": "XUAN"
+  },
+  "displayName": "国服建筑涂装",
+  "downloadParts": null,
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/xxxuan42/evejs-mod-serenity-structure-skins/releases/download/v1.0.5/serenity-structure-skins-1.0.5.zip"
+    }
+  ],
+  "id": "serenity-structure-skins",
+  "publishedAt": "2026-11-29",
+  "schemaVersion": 1,
+  "sha256": "eaa09d2aaea7b0275923680e8b9f2d0cc71ffff1483c87a812ea0500bc8f9f91",
+  "sizeBytes": 75328,
+  "source": "xxxuan42/evejs-mod-serenity-structure-skins",
+  "submittedAt": "2026-11-29T11:09:22.727Z",
+  "version": "1.0.5"
+}
