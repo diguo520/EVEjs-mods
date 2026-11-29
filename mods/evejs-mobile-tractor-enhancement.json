@@ -1,0 +1,24 @@
+{
+  "author": {
+    "id": "au-mvdfee9me05u",
+    "keyId": "0f5102b5a107",
+    "name": "XUAN"
+  },
+  "displayName": "牵引装置增强",
+  "downloadParts": null,
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/xxxuan42/evejs-mod-evejs-mobile-tractor-enhancement/releases/download/v1.5.1/evejs-mobile-tractor-enhancement-1.5.1.zip"
+    }
+  ],
+  "id": "evejs-mobile-tractor-enhancement",
+  "publishedAt": "2026-11-29",
+  "schemaVersion": 1,
+  "sha256": "82bc579793020065754d5c161ae7d89b81f7519cf767ca0552739e7df220dcad",
+  "sizeBytes": 49900,
+  "source": "xxxuan42/evejs-mod-evejs-mobile-tractor-enhancement",
+  "submittedAt": "2026-11-29T06:49:11.102Z",
+  "version": "1.5.1"
+}
