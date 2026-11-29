@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-jita-xl-deploy/releases/download/v1.1.6/evejs-jita-xl-deploy-1.1.6.zip"
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-jita-xl-deploy/releases/download/v1.1.7/evejs-jita-xl-deploy-1.1.7.zip"
     }
   ],
   "id": "evejs-jita-xl-deploy",
-  "publishedAt": "2026-11-28",
+  "publishedAt": "2026-11-29",
   "schemaVersion": 1,
-  "sha256": "4fe7f95becf21337aa5f846b24b92393eadaa5956ba4cc0744196b0d3fecd332",
-  "sizeBytes": 33670,
+  "sha256": "eab7b0f5c6de18431cdc1b4753b5a82283e968ec4392683e71d9bb5fcf9a6ac0",
+  "sizeBytes": 34439,
   "source": "moyuxitypebigFatfish/evejs-mod-evejs-jita-xl-deploy",
-  "submittedAt": "2026-11-28T12:54:56.412Z",
-  "version": "1.1.6"
+  "submittedAt": "2026-11-29T12:18:48.458Z",
+  "version": "1.1.7"
 }
