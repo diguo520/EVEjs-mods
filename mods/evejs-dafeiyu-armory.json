@@ -4,21 +4,21 @@
     "keyId": "8596438f3c87",
     "name": "神秘大肥鱼"
   },
-  "displayName": "大肥鱼氏改良型多谱式护盾增强器",
+  "displayName": "大肥鱼武装库之抗性装备",
   "downloadParts": null,
   "downloadUrls": [
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory/releases/download/v1.5.4/evejs-dafeiyu-armory-1.5.4.zip"
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory/releases/download/v1.8.1/evejs-dafeiyu-armory-1.8.1.zip"
     }
   ],
   "id": "evejs-dafeiyu-armory",
-  "publishedAt": "2026-11-28",
+  "publishedAt": "2026-11-29",
   "schemaVersion": 1,
-  "sha256": "fb57159fb75f6d2c4a72e0dda6e49855070c0b1b25449d7f7f035bf448dad0f2",
-  "sizeBytes": 11941227,
+  "sha256": "9d4cb895c0075c0fd134c138930d79b661ec0a7cb88e8c7ffb98d43d6e34d703",
+  "sizeBytes": 11963698,
   "source": "moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory",
-  "submittedAt": "2026-11-28T12:46:48.223Z",
-  "version": "1.5.4"
+  "submittedAt": "2026-11-29T09:21:46.299Z",
+  "version": "1.8.1"
 }
