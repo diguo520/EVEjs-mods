@@ -1,0 +1,24 @@
+{
+  "author": {
+    "id": "au-mwxs4qg1v75i",
+    "keyId": "8596438f3c87",
+    "name": "神秘大肥鱼"
+  },
+  "displayName": "蓝鲸级（更强的矿业旗舰！）",
+  "downloadParts": null,
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-lanjing-class/releases/download/v1.0.5/evejs-lanjing-class-1.0.5.zip"
+    }
+  ],
+  "id": "evejs-lanjing-class",
+  "publishedAt": "2026-11-30",
+  "schemaVersion": 1,
+  "sha256": "140ae8d92da44c703e43116203d2418f61ca006edeb288f160aaa9ac43a39d90",
+  "sizeBytes": 53944,
+  "source": "moyuxitypebigFatfish/evejs-mod-evejs-lanjing-class",
+  "submittedAt": "2026-11-30T09:14:39.541Z",
+  "version": "1.0.5"
+}
