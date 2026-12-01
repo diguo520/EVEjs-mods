@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/xxxuan42/evejs-mod-evejs-mobile-tractor-enhancement/releases/download/v1.6.0/evejs-mobile-tractor-enhancement-1.6.0.zip"
+      "url": "https://github.com/xxxuan42/evejs-mod-evejs-mobile-tractor-enhancement/releases/download/v1.8.0/evejs-mobile-tractor-enhancement-1.8.0.zip"
     }
   ],
   "id": "evejs-mobile-tractor-enhancement",
   "publishedAt": "2026-12-01",
   "schemaVersion": 1,
-  "sha256": "def7682f0547a4bc856735d3164a3370bf5e2163b12eef20036d5e00283985ef",
-  "sizeBytes": 51920,
+  "sha256": "67b3ad650210c904e5dc06b16008e03869dd5858f53c425c2fb4abb118cedcf4",
+  "sizeBytes": 59863,
   "source": "xxxuan42/evejs-mod-evejs-mobile-tractor-enhancement",
-  "submittedAt": "2026-12-01T13:45:42.036Z",
-  "version": "1.6.0"
+  "submittedAt": "2026-12-01T16:34:52.848Z",
+  "version": "1.8.0"
 }
