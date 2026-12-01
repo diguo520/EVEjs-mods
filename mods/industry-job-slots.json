@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/jealous123456789/evejs-mod-industry-job-slots/releases/download/v1.0.3/industry-job-slots-1.0.3.zip"
+      "url": "https://github.com/jealous123456789/evejs-mod-industry-job-slots/releases/download/v1.0.4/industry-job-slots-1.0.4.zip"
     }
   ],
   "id": "industry-job-slots",
-  "publishedAt": "2026-11-27",
+  "publishedAt": "2026-12-01",
   "schemaVersion": 1,
-  "sha256": "e30ad9e4aa729a2c819db1ee90cfa1eb5e2398e783c3291e249a3c7d27b19b1a",
-  "sizeBytes": 35913,
+  "sha256": "4491eb4156f68405f513c3e5dcf8d46dd0eb47ead38283c9631c6bde2f7a8a17",
+  "sizeBytes": 39714,
   "source": "jealous123456789/evejs-mod-industry-job-slots",
-  "submittedAt": "2026-11-27T02:59:59.568Z",
-  "version": "1.0.3"
+  "submittedAt": "2026-12-01T06:52:26.138Z",
+  "version": "1.0.4"
 }
