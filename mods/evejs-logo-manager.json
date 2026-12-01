@@ -4,21 +4,21 @@
     "keyId": "6d218baa968e",
     "name": "普罗旺斯煎饼果子"
   },
-  "displayName": "联盟图标管理器",
+  "displayName": "联盟及军团图标管理器",
   "downloadParts": null,
   "downloadUrls": [
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/jealous123456789/evejs-mod-evejs-logo-manager/releases/download/v1.1.0/evejs-logo-manager-1.1.0.zip"
+      "url": "https://github.com/jealous123456789/evejs-mod-evejs-logo-manager/releases/download/v1.1.1/evejs-logo-manager-1.1.1.zip"
     }
   ],
   "id": "evejs-logo-manager",
-  "publishedAt": "2026-11-30",
+  "publishedAt": "2026-12-01",
   "schemaVersion": 1,
-  "sha256": "3c77de5f111eb90360254756ba3ae44308715c6a221940a2a85d7ffb330a3383",
-  "sizeBytes": 69358,
+  "sha256": "0fcb6e46dc823e02991d694f1342eb7b5d83b472f7e55b4a0690840bf76dfc13",
+  "sizeBytes": 77315,
   "source": "jealous123456789/evejs-mod-evejs-logo-manager",
-  "submittedAt": "2026-11-30T22:02:08.058Z",
-  "version": "1.1.0"
+  "submittedAt": "2026-12-01T10:06:42.901Z",
+  "version": "1.1.1"
 }
