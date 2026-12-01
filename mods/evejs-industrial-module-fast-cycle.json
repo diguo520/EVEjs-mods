@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/xxxuan42/evejs-mod-evejs-industrial-module-fast-cycle/releases/download/v1.3.1/evejs-industrial-module-fast-cycle-1.3.1.zip"
+      "url": "https://github.com/xxxuan42/evejs-mod-evejs-industrial-module-fast-cycle/releases/download/v1.3.2/evejs-industrial-module-fast-cycle-1.3.2.zip"
     }
   ],
   "id": "evejs-industrial-module-fast-cycle",
-  "publishedAt": "2026-11-26",
+  "publishedAt": "2026-12-01",
   "schemaVersion": 1,
-  "sha256": "2e27cfac9489e513c5849380b0e0c32537d4b1a6f4bbf3e7bb91859807262a13",
-  "sizeBytes": 27188,
+  "sha256": "ca4d81e471ecacc02164fa191eca03a6c0cb8297e15c08d04130beccf961463d",
+  "sizeBytes": 27893,
   "source": "xxxuan42/evejs-mod-evejs-industrial-module-fast-cycle",
-  "submittedAt": "2026-11-26T16:34:29.623Z",
-  "version": "1.3.1"
+  "submittedAt": "2026-12-01T13:40:47.279Z",
+  "version": "1.3.2"
 }
