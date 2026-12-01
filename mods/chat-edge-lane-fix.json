@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/jealous123456789/evejs-mod-chat-edge-lane-fix/releases/download/v1.0.2/chat-edge-lane-fix-1.0.2.zip"
+      "url": "https://github.com/jealous123456789/evejs-mod-chat-edge-lane-fix/releases/download/v1.0.3/chat-edge-lane-fix-1.0.3.zip"
     }
   ],
   "id": "chat-edge-lane-fix",
-  "publishedAt": "2026-11-27",
+  "publishedAt": "2026-12-01",
   "schemaVersion": 1,
-  "sha256": "8f2223ed4dde8d2e53d0f7f7a30e4736f231e1cda52e16374ab3aeb968f6a84d",
-  "sizeBytes": 15388,
+  "sha256": "5823bfb087f9063b9c2b64cb6506f48456cf84d5f18cbb79bf483a0075951802",
+  "sizeBytes": 18803,
   "source": "jealous123456789/evejs-mod-chat-edge-lane-fix",
-  "submittedAt": "2026-11-27T03:03:51.929Z",
-  "version": "1.0.2"
+  "submittedAt": "2026-12-01T07:01:12.362Z",
+  "version": "1.0.3"
 }
