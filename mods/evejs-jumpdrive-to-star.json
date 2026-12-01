@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/xxxuan42/evejs-mod-evejs-jumpdrive-to-star/releases/download/v1.22.0/evejs-jumpdrive-to-star-1.22.0.zip"
+      "url": "https://github.com/xxxuan42/evejs-mod-evejs-jumpdrive-to-star/releases/download/v1.24.0/evejs-jumpdrive-to-star-1.24.0.zip"
     }
   ],
   "id": "evejs-jumpdrive-to-star",
-  "publishedAt": "2026-11-27",
+  "publishedAt": "2026-12-01",
   "schemaVersion": 1,
-  "sha256": "d0f4d2fa73ce2826a10944118ff059b772eac9ac5a3a19442702346d936c10b7",
-  "sizeBytes": 76743,
+  "sha256": "99734899887d6b1aff7bd1d6a8cc89c1e947841525f13d8d5a241b94af9ee177",
+  "sizeBytes": 78961,
   "source": "xxxuan42/evejs-mod-evejs-jumpdrive-to-star",
-  "submittedAt": "2026-11-27T14:08:38.338Z",
-  "version": "1.22.0"
+  "submittedAt": "2026-12-01T13:42:26.322Z",
+  "version": "1.24.0"
 }
