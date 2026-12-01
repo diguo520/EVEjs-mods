@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/xxxuan42/evejs-mod-evejs-missile-retarget/releases/download/v1.7.1/evejs-missile-retarget-1.7.1.zip"
+      "url": "https://github.com/xxxuan42/evejs-mod-evejs-missile-retarget/releases/download/v1.8.0/evejs-missile-retarget-1.8.0.zip"
     }
   ],
   "id": "evejs-missile-retarget",
-  "publishedAt": "2026-11-26",
+  "publishedAt": "2026-12-01",
   "schemaVersion": 1,
-  "sha256": "93609705bd420fb90f733c7f1c10f3f76b17cef24bc87ea7852a69b18ace1b96",
-  "sizeBytes": 51754,
+  "sha256": "de8263318d4d5c1c77ce6adfdf1d0e12c5e83cb907ecc47226e309993dacf854",
+  "sizeBytes": 52326,
   "source": "xxxuan42/evejs-mod-evejs-missile-retarget",
-  "submittedAt": "2026-11-26T16:21:41.490Z",
-  "version": "1.7.1"
+  "submittedAt": "2026-12-01T13:44:00.101Z",
+  "version": "1.8.0"
 }
