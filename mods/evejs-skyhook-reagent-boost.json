@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/xxxuan42/evejs-mod-evejs-skyhook-reagent-boost/releases/download/v1.7.2/evejs-skyhook-reagent-boost-1.7.2.zip"
+      "url": "https://github.com/xxxuan42/evejs-mod-evejs-skyhook-reagent-boost/releases/download/v1.7.4/evejs-skyhook-reagent-boost-1.7.4.zip"
     }
   ],
   "id": "evejs-skyhook-reagent-boost",
-  "publishedAt": "2026-11-27",
+  "publishedAt": "2026-12-01",
   "schemaVersion": 1,
-  "sha256": "486d25b0a17d1a54842626884f060345a20181e27a831d162128503ffe7a63fd",
-  "sizeBytes": 84010,
+  "sha256": "835edc3f0cd2fd6c5a894192f93517677c84961c7834f11280138cf2895e23aa",
+  "sizeBytes": 84546,
   "source": "xxxuan42/evejs-mod-evejs-skyhook-reagent-boost",
-  "submittedAt": "2026-11-27T13:59:36.789Z",
-  "version": "1.7.2"
+  "submittedAt": "2026-12-01T13:53:04.568Z",
+  "version": "1.7.4"
 }
