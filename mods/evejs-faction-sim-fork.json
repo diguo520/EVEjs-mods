@@ -1,0 +1,24 @@
+{
+  "author": {
+    "id": "au-mwyf56y500b6",
+    "keyId": "44d5bd0a6a46",
+    "name": "keleha"
+  },
+  "displayName": "NPC 势力模拟·整合版（衍生维护版）",
+  "downloadParts": null,
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/fengkuangtm/evejs-mod-evejs-faction-sim-fork/releases/download/v1.0.0/evejs-faction-sim-fork-1.0.0.zip"
+    }
+  ],
+  "id": "evejs-faction-sim-fork",
+  "publishedAt": "2026-12-02",
+  "schemaVersion": 1,
+  "sha256": "3873fcb63294ecea05e8b908492966183f655fc55abee804f9c482c55616733c",
+  "sizeBytes": 13891671,
+  "source": "fengkuangtm/evejs-mod-evejs-faction-sim-fork",
+  "submittedAt": "2026-12-02T06:57:13.997Z",
+  "version": "1.0.0"
+}
