@@ -1,7 +1,7 @@
 {
   "author": {
-    "id": "au-mwhvr4ds3ji8",
-    "keyId": "1e74f0de8f5f",
+    "id": "au-mwxfmuhq1j5p",
+    "keyId": "8ffff1ca5559",
     "name": "Mimataer"
   },
   "displayName": "远征",
@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/Mimataer/evejs-mod-evejs-yuan-zheng/releases/download/v1.1.21/evejs-yuan-zheng-1.1.21.zip"
+      "url": "https://github.com/Mimataer/evejs-mod-evejs-yuan-zheng/releases/download/v1.2.0/evejs-yuan-zheng-1.2.0.zip"
     }
   ],
   "id": "evejs-yuan-zheng",
-  "publishedAt": "2026-11-21",
+  "publishedAt": "2026-12-02",
   "schemaVersion": 1,
-  "sha256": "fe7e6042c4f776e680bb4aa4302a8e526c5c1816301c9da9151fdadd286c6073",
-  "sizeBytes": 97039,
+  "sha256": "ab73d09da2265873d12e64130d2ba00b01fd7f33da8d172aa4bb4606c4171066",
+  "sizeBytes": 110372,
   "source": "Mimataer/evejs-mod-evejs-yuan-zheng",
-  "submittedAt": "2026-11-21T19:51:59.689Z",
-  "version": "1.1.21"
+  "submittedAt": "2026-12-02T06:17:24.229Z",
+  "version": "1.2.0"
 }
