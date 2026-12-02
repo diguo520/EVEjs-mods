@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/Mimataer/evejs-mod-evejs-yuan-zheng/releases/download/v1.2.0/evejs-yuan-zheng-1.2.0.zip"
+      "url": "https://github.com/Mimataer/evejs-mod-evejs-yuan-zheng/releases/download/v1.2.1/evejs-yuan-zheng-1.2.1.zip"
     }
   ],
   "id": "evejs-yuan-zheng",
   "publishedAt": "2026-12-02",
   "schemaVersion": 1,
-  "sha256": "ab73d09da2265873d12e64130d2ba00b01fd7f33da8d172aa4bb4606c4171066",
-  "sizeBytes": 110372,
+  "sha256": "131180f0e34849e84f9e5a773977b190e5ae122de9d0cf0e9ed6fd23ea7f040c",
+  "sizeBytes": 112187,
   "source": "Mimataer/evejs-mod-evejs-yuan-zheng",
-  "submittedAt": "2026-12-02T06:17:24.229Z",
-  "version": "1.2.0"
+  "submittedAt": "2026-12-02T15:26:42.333Z",
+  "version": "1.2.1"
 }
