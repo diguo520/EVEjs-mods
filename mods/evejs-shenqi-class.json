@@ -1,0 +1,24 @@
+{
+  "author": {
+    "id": "au-mwxs4qg1v75i",
+    "keyId": "8596438f3c87",
+    "name": "神秘大肥鱼"
+  },
+  "displayName": "神祇级无畏舰",
+  "downloadParts": null,
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-shenqi-class/releases/download/v1.0.12/evejs-shenqi-class-1.0.12.zip"
+    }
+  ],
+  "id": "evejs-shenqi-class",
+  "publishedAt": "2026-12-06",
+  "schemaVersion": 1,
+  "sha256": "eb75103d5e3bb42ed00d6e89effdf22d1683128212624b806e021709ddb63065",
+  "sizeBytes": 614137,
+  "source": "moyuxitypebigFatfish/evejs-mod-evejs-shenqi-class",
+  "submittedAt": "2026-12-06T15:53:52.786Z",
+  "version": "1.0.12"
+}
