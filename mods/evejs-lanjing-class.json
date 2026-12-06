@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-lanjing-class/releases/download/v1.0.16/evejs-lanjing-class-1.0.16.zip"
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-lanjing-class/releases/download/v1.0.18/evejs-lanjing-class-1.0.18.zip"
     }
   ],
   "id": "evejs-lanjing-class",
-  "publishedAt": "2026-12-03",
+  "publishedAt": "2026-12-06",
   "schemaVersion": 1,
-  "sha256": "8d6745fd7648d2cbe81629a70bed71fbefc6b8edd7adc7ac59477719d874a919",
-  "sizeBytes": 66182,
+  "sha256": "cbab9b9c6d931d8011843f115d78b8f5baa66c79ffbd3d5481809168093f5146",
+  "sizeBytes": 74048,
   "source": "moyuxitypebigFatfish/evejs-mod-evejs-lanjing-class",
-  "submittedAt": "2026-12-03T06:14:58.228Z",
-  "version": "1.0.16"
+  "submittedAt": "2026-12-06T16:32:57.039Z",
+  "version": "1.0.18"
 }
