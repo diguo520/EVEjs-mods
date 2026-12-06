@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-shenqi-class/releases/download/v1.0.12/evejs-shenqi-class-1.0.12.zip"
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-shenqi-class/releases/download/v1.0.14/evejs-shenqi-class-1.0.14.zip"
     }
   ],
   "id": "evejs-shenqi-class",
   "publishedAt": "2026-12-06",
   "schemaVersion": 1,
-  "sha256": "eb75103d5e3bb42ed00d6e89effdf22d1683128212624b806e021709ddb63065",
-  "sizeBytes": 614137,
+  "sha256": "181bb6762086825ead3f63bf91285157fac2275ba95593926cbb2460c7d7bf4f",
+  "sizeBytes": 614919,
   "source": "moyuxitypebigFatfish/evejs-mod-evejs-shenqi-class",
-  "submittedAt": "2026-12-06T15:53:52.786Z",
-  "version": "1.0.12"
+  "submittedAt": "2026-12-06T16:31:27.732Z",
+  "version": "1.0.14"
 }
