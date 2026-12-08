@@ -4,21 +4,21 @@
     "keyId": "4dc2a450ce0a",
     "name": "ZZKK"
   },
-  "displayName": "舰船作业助手 261126 适配版",
+  "displayName": "舰船作业助手 261126 融合版",
   "downloadParts": null,
   "downloadUrls": [
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/zhukai121/evejs-mod-ship-operations-assistant-261126/releases/download/v0.1.5/ship-operations-assistant-261126-0.1.5.zip"
+      "url": "https://github.com/zhukai121/evejs-mod-ship-operations-assistant-261126/releases/download/v0.1.7/ship-operations-assistant-261126-0.1.7.zip"
     }
   ],
   "id": "ship-operations-assistant-261126",
-  "publishedAt": "2026-12-05",
+  "publishedAt": "2026-12-08",
   "schemaVersion": 1,
-  "sha256": "71833e5ca7d8742cb1382c6ebead522063e4ee34093e56f5377335e76ab2c284",
-  "sizeBytes": 587205,
+  "sha256": "efea254a619066a331d2621ddeb5b2d34cb58bd63ec387d120a77d07eaa0eb1e",
+  "sizeBytes": 613102,
   "source": "zhukai121/evejs-mod-ship-operations-assistant-261126",
-  "submittedAt": "2026-12-05T02:51:23.686Z",
-  "version": "0.1.5"
+  "submittedAt": "2026-12-08T02:32:01.721Z",
+  "version": "0.1.7"
 }
