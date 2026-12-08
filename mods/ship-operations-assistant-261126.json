@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/zhukai121/evejs-mod-ship-operations-assistant-261126/releases/download/v0.1.7/ship-operations-assistant-261126-0.1.7.zip"
+      "url": "https://github.com/zhukai121/evejs-mod-ship-operations-assistant-261126/releases/download/v0.1.8/ship-operations-assistant-261126-0.1.8.zip"
     }
   ],
   "id": "ship-operations-assistant-261126",
   "publishedAt": "2026-12-08",
   "schemaVersion": 1,
-  "sha256": "efea254a619066a331d2621ddeb5b2d34cb58bd63ec387d120a77d07eaa0eb1e",
-  "sizeBytes": 613102,
+  "sha256": "24c8e9b0c1063b579bd6bc85e7b0abd6e58ab9d7b507dbd248aab1cbd8e18ced",
+  "sizeBytes": 614155,
   "source": "zhukai121/evejs-mod-ship-operations-assistant-261126",
-  "submittedAt": "2026-12-08T02:32:01.721Z",
-  "version": "0.1.7"
+  "submittedAt": "2026-12-08T03:45:00.930Z",
+  "version": "0.1.8"
 }
