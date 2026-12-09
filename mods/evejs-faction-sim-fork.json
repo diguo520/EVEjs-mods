@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/fengkuangtm/evejs-mod-evejs-faction-sim-fork/releases/download/v1.0.11/evejs-faction-sim-fork-1.0.11.zip"
+      "url": "https://github.com/fengkuangtm/evejs-mod-evejs-faction-sim-fork/releases/download/v1.1.0/evejs-faction-sim-fork-1.1.0.zip"
     }
   ],
   "id": "evejs-faction-sim-fork",
-  "publishedAt": "2026-12-07",
+  "publishedAt": "2026-12-09",
   "schemaVersion": 1,
-  "sha256": "9562673d4d0069991d0d096ccbdb45b8509af8b04faa6188f4ed5973ec696b8d",
-  "sizeBytes": 14031776,
+  "sha256": "a17106ae6d9b99999e03a4b40a8d5768445f6b5c6113301df7ad4438b8c691d9",
+  "sizeBytes": 14084017,
   "source": "fengkuangtm/evejs-mod-evejs-faction-sim-fork",
-  "submittedAt": "2026-12-07T16:27:23.117Z",
-  "version": "1.0.11"
+  "submittedAt": "2026-12-09T15:19:03.615Z",
+  "version": "1.1.0"
 }
