@@ -4,21 +4,21 @@
     "keyId": "4ca52951d2b9",
     "name": "没名堂"
   },
-  "displayName": "军团A自动刷怪",
+  "displayName": "军团AI自动刷怪",
   "downloadParts": null,
   "downloadUrls": [
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/HotshotGOGOGO/evejs-mod-corp-ai-combat/releases/download/v0.1.6/corp-ai-combat-0.1.6.zip"
+      "url": "https://github.com/HotshotGOGOGO/evejs-mod-corp-ai-combat/releases/download/v0.1.7/corp-ai-combat-0.1.7.zip"
     }
   ],
   "id": "corp-ai-combat",
-  "publishedAt": "2026-12-08",
+  "publishedAt": "2026-12-09",
   "schemaVersion": 1,
-  "sha256": "19d5d49069b5f9d7500dd47720fcad228734cebeaf48ec086406541e74d7192e",
-  "sizeBytes": 43428,
+  "sha256": "98b803fcf2790126bd14fdf72838589cf5e81072eb0d8bea3694b74a0ad90b79",
+  "sizeBytes": 47941,
   "source": "HotshotGOGOGO/evejs-mod-corp-ai-combat",
-  "submittedAt": "2026-12-08T02:45:49.561Z",
-  "version": "0.1.6"
+  "submittedAt": "2026-12-09T12:46:37.719Z",
+  "version": "0.1.7"
 }
