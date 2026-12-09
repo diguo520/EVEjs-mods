@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/Mimataer/evejs-mod-evejs-xin-shi-li-chuan/releases/download/v0.3.1/evejs-xin-shi-li-chuan-0.3.1.zip"
+      "url": "https://github.com/Mimataer/evejs-mod-evejs-xin-shi-li-chuan/releases/download/v0.3.2/evejs-xin-shi-li-chuan-0.3.2.zip"
     }
   ],
   "id": "evejs-xin-shi-li-chuan",
   "publishedAt": "2026-12-09",
   "schemaVersion": 1,
-  "sha256": "40b8536e3e2ff9ed45f487218dd18fc0d4cff29eabf0405dc92bd6e1be0795fe",
-  "sizeBytes": 105486,
+  "sha256": "e00d0af892bde42aed3e624000873dda658748f4e2bc35e98147726216e6bfcb",
+  "sizeBytes": 16795440,
   "source": "Mimataer/evejs-mod-evejs-xin-shi-li-chuan",
-  "submittedAt": "2026-12-09T06:57:38.621Z",
-  "version": "0.3.1"
+  "submittedAt": "2026-12-09T08:50:08.256Z",
+  "version": "0.3.2"
 }
