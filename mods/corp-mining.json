@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/HotshotGOGOGO/evejs-mod-corp-mining/releases/download/v1.0.0/corp-mining-1.0.0.zip"
+      "url": "https://github.com/HotshotGOGOGO/evejs-mod-corp-mining/releases/download/v1.0.1/corp-mining-1.0.1.zip"
     }
   ],
   "id": "corp-mining",
-  "publishedAt": "2026-12-09",
+  "publishedAt": "2026-12-10",
   "schemaVersion": 1,
-  "sha256": "48e5d89b8bf9ded321fa68fd1a06a15ca1e6a5c3537f618e067fad7b6d0295f8",
-  "sizeBytes": 127069,
+  "sha256": "2d2eda774bbb4c09d6a8c7af2bfd494e2ce0045954b4a560fa4e00ffa55d6b6d",
+  "sizeBytes": 127636,
   "source": "HotshotGOGOGO/evejs-mod-corp-mining",
-  "submittedAt": "2026-12-09T12:44:47.654Z",
-  "version": "1.0.0"
+  "submittedAt": "2026-12-10T14:35:16.794Z",
+  "version": "1.0.1"
 }
