@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-wanxiang-class/releases/download/v1.0.13/evejs-wanxiang-class-1.0.13.zip"
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-wanxiang-class/releases/download/v1.0.15/evejs-wanxiang-class-1.0.15.zip"
     }
   ],
   "id": "evejs-wanxiang-class",
-  "publishedAt": "2026-12-06",
+  "publishedAt": "2026-12-11",
   "schemaVersion": 1,
-  "sha256": "c8dd59e1ec1a3f8c859f638e7944fcc55299eef93f633ad60bec328d1f541682",
-  "sizeBytes": 68007,
+  "sha256": "81fb2cd6e7c62e5a3755bfa70fd2c916ab0efbff476c9c988ced324fc85bcd1e",
+  "sizeBytes": 82113,
   "source": "moyuxitypebigFatfish/evejs-mod-evejs-wanxiang-class",
-  "submittedAt": "2026-12-06T16:53:34.575Z",
-  "version": "1.0.13"
+  "submittedAt": "2026-12-11T07:12:07.689Z",
+  "version": "1.0.15"
 }
