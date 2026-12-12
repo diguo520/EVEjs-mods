@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-12T02:58:42.149Z",
+  "publishedAt": "2026-12-12T09:58:10.986Z",
   "mods": [
     {
       "author": {
@@ -179,7 +179,7 @@
       ],
       "version": "1.3.3",
       "source": "ZherryAbyss/evejs-mod-evejs-autotrade",
-      "downloads": 140,
+      "downloads": 141,
       "cdnHits": 0
     },
     {
@@ -222,7 +222,7 @@
       "tags": [],
       "version": "1.1.0",
       "source": "rzwm/evejs-mod-evejs-beijing-time",
-      "downloads": 553,
+      "downloads": 554,
       "cdnHits": 0
     },
     {
@@ -323,7 +323,7 @@
       ],
       "version": "1.0.3",
       "source": "ZherryAbyss/evejs-mod-evejs-equipnotdecay",
-      "downloads": 91,
+      "downloads": 92,
       "cdnHits": 0
     },
     {
@@ -372,7 +372,7 @@
       ],
       "version": "1.1.12",
       "source": "diguo520/evejs-mod-evejs-autolockfire",
-      "downloads": 2585,
+      "downloads": 2591,
       "cdnHits": 0
     },
     {
@@ -436,7 +436,7 @@
       ],
       "version": "1.0.24",
       "source": "diguo520/evejs-mod-evejs-automining",
-      "downloads": 2104,
+      "downloads": 2106,
       "cdnHits": 3121
     },
     {
@@ -480,7 +480,7 @@
       "tags": [],
       "version": "1.0.3",
       "source": "guihaitianyi-cmd/evejs-mod-evejs-evejs-hacking-suite-1-0-3",
-      "downloads": 399,
+      "downloads": 401,
       "cdnHits": 0
     },
     {
@@ -616,7 +616,7 @@
       "tags": [],
       "version": "0.1.6",
       "source": "MateralCMX/evejs-mod-gm-menu-localization",
-      "downloads": 1095,
+      "downloads": 1097,
       "cdnHits": 6
     },
     {
@@ -778,7 +778,7 @@
       ],
       "banner": "shots/Banner/banner.jpg",
       "source": "xuenaimiao/evejs-mod-evejs-faction-sim",
-      "downloads": 2724,
+      "downloads": 2726,
       "cdnHits": 3340
     },
     {
@@ -839,7 +839,7 @@
       ],
       "version": "1.1.1",
       "source": "fengkuangtm/evejs-mod-evejs-faction-sim-fork",
-      "downloads": 960,
+      "downloads": 981,
       "cdnHits": 0
     },
     {
@@ -929,7 +929,7 @@
       "tags": [],
       "version": "0.6.0",
       "source": "Jasper377/evejs-mod-evejs-npc-console",
-      "downloads": 342,
+      "downloads": 343,
       "cdnHits": 0
     },
     {
@@ -1301,7 +1301,7 @@
       "tags": [],
       "version": "1.0.2",
       "source": "exiell/evejs-mod-evejs-npc",
-      "downloads": 187,
+      "downloads": 188,
       "cdnHits": 0
     },
     {
@@ -1388,7 +1388,7 @@
       ],
       "version": "1.2.1",
       "source": "ZherryAbyss/evejs-mod-evejs-viewjitaorders",
-      "downloads": 47,
+      "downloads": 49,
       "cdnHits": 0
     },
     {
@@ -1436,7 +1436,7 @@
       ],
       "version": "1.0.15",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-wanxiang-class",
-      "downloads": 134,
+      "downloads": 138,
       "cdnHits": 0
     },
     {
@@ -1479,7 +1479,7 @@
       "tags": [],
       "version": "0.1.2",
       "source": "injusticemaster/evejs-mod-world-ark-91900",
-      "downloads": 429,
+      "downloads": 430,
       "cdnHits": 0
     },
     {
@@ -1529,7 +1529,7 @@
       ],
       "version": "1.0.12",
       "source": "diguo520/evejs-mod-evejs-cntext-fix",
-      "downloads": 1726,
+      "downloads": 1735,
       "cdnHits": 2
     },
     {
@@ -1626,7 +1626,7 @@
       ],
       "version": "1.7.4",
       "source": "xxxuan42/evejs-mod-evejs-skyhook-reagent-boost",
-      "downloads": 1053,
+      "downloads": 1056,
       "cdnHits": 0
     },
     {
@@ -1680,6 +1680,79 @@
     },
     {
       "author": {
+        "id": "au-mvgf59rqpaue",
+        "keyId": "6d218baa968e",
+        "name": "普罗旺斯煎饼果子"
+      },
+      "category": "玩法",
+      "changelog": "增加了海盗叛乱，海盗要塞，海盗索迪约及相关玩法的测试版\n修复了部分远征无法跃迁到目的地的bug",
+      "conflicts": [
+        "mission-repair",
+        "evejs-yuan-zheng"
+      ],
+      "delisted": false,
+      "description": "对安全代理人任务，史诗线，故事线，DED死亡空间，远征及非评级复合体进行全面精修",
+      "displayName": "任务，远征，DED，非评级修复",
+      "downloadUrls": [
+        {
+          "mirror": "github",
+          "priority": 1,
+          "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.4.0/mission-content-repair-1.4.0.zip"
+        }
+      ],
+      "evejsVersions": [
+        "261028.x",
+        "261108.x",
+        "261115.x",
+        "261126.x",
+        "261130.x"
+      ],
+      "featured": false,
+      "highlights": [
+        "职业代理人：四族四职业任务可接可玩，奖励正常；执法者任务与 AIR 职业计划已修复。",
+        "安全与专业代理人：L1-L5 安全、物流、采矿、科研任务可正常完成；物流、采矿、科研按等级分档。",
+        "故事线：完成 16 个同势力同等级任务后，可正常触发、接取、完成和发奖。",
+        "史诗线：任务链可接可玩，门禁和阶段推进正常。",
+        "燃烧者：任务正常刷出，19 类燃烧者按真实势力、舰型和掉落归属修正。",
+        "评级死亡空间：50 个站点模板完成修复，门链、刷怪、监察官和奖励可用；按评级限制最大舰级。",
+        "远征：70 条远征链可逐节推进，最长 7 节，支持 24 小时清理和末节监察官。",
+        "海盗要塞：全服自动刷新，可组队攻打；含响应舰队、增援舰队、赏金、装甲舱和残骸。",
+        "海盗叛乱：五个系统可推进腐化或镇压，据点可攻打并结算忠诚点。",
+        "阵营玩法和战役：民兵归属、领地设施、战役目标、军事行动和忠诚点结算可用。",
+        "通用修复：任务目标、敌人编成、势力归属、门禁、场景、奖励和完成判定均已校准。"
+      ],
+      "history": [],
+      "id": "mission-content-repair",
+      "publishedAt": "2026-12-12",
+      "readme": [
+        "L1-L5 安全任务以及物流、采矿、科研任务可正常接取和完成；物流、采矿、科研按代理人等级分档，三处安全任务按核实内容定点修正。",
+        "故事线在完成 16 个同势力同等级任务后正常触发并发放奖励。史诗线可正常接取和推进，阶段门禁与完成判定已修复。",
+        "燃烧者任务可正常刷出和完成，19 类燃烧者按任务数据中的真实势力、舰型和归属修正，避免套错势力或掉落。",
+        "50 个评级死亡空间模板完成修复，门链、房间敌人、监察官和奖励可用；按评级限制最大舰级，超限拒绝、低限允许。",
+        "70 条远征链可正常触发和逐节推进，最长 7 节；支持 24 小时时限清理，末节有监察官波次，完成后正常结算。",
+        "海盗要塞会自动刷新，可组队攻打；受到攻击后按阶段召唤响应舰队和增援，摧毁后结算赏金、装甲舱和残骸。",
+        "海盗叛乱在五个系统内推进，玩家可通过腐化或镇压提升阶段，阶段提升后暴露海盗据点，摧毁后结算忠诚点。",
+        "阵营战争支持民兵归属、领地设施和忠诚点结算；阵营战役支持多阶段目标、军事行动和奖励结算。",
+        "感谢 materal 大佬、一闪一闪亮晶大佬和柯南大佬提供任务修复内容与任务数据。"
+      ],
+      "repo": "https://github.com/jealous123456789/evejs-mod-mission-content-repair",
+      "requiresRestart": true,
+      "sha256": "df527a18579b736ebee9d2baf0232787341ed788d6c21f4e580c4684db1ffb45",
+      "sizeBytes": 21261681,
+      "tags": [
+        "任务",
+        "修复",
+        "职业代理人",
+        "安全代理人",
+        "史诗线"
+      ],
+      "version": "1.4.0",
+      "source": "jealous123456789/evejs-mod-mission-content-repair",
+      "downloads": 3461,
+      "cdnHits": 6
+    },
+    {
+      "author": {
         "id": "au-muxt6kcyxsf4",
         "keyId": "54c1f8afabfe",
         "name": "Materal"
@@ -1725,81 +1798,8 @@
       "tags": [],
       "version": "0.1.2",
       "source": "MateralCMX/evejs-mod-mission-repair",
-      "downloads": 624,
+      "downloads": 625,
       "cdnHits": 0
-    },
-    {
-      "author": {
-        "id": "au-mvgf59rqpaue",
-        "keyId": "6d218baa968e",
-        "name": "普罗旺斯煎饼果子"
-      },
-      "category": "玩法",
-      "changelog": "修正了bug",
-      "conflicts": [
-        "mission-repair",
-        "evejs-yuan-zheng"
-      ],
-      "delisted": false,
-      "description": "对安全代理人任务，史诗线，故事线，DED死亡空间进行全面精修",
-      "displayName": "任务及DED死亡空间修复",
-      "downloadUrls": [
-        {
-          "mirror": "github",
-          "priority": 1,
-          "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.3.9/mission-content-repair-1.3.9.zip"
-        }
-      ],
-      "evejsVersions": [
-        "261028.x",
-        "261108.x",
-        "261115.x",
-        "261126.x",
-        "261130.x"
-      ],
-      "featured": false,
-      "highlights": [
-        "职业代理人：四族四职业任务可接可玩，奖励正常；执法者任务与 AIR 职业计划已修复。",
-        "安全与专业代理人：L1-L5 安全、物流、采矿、科研任务可正常完成；物流、采矿、科研按等级分档。",
-        "故事线：完成 16 个同势力同等级任务后，可正常触发、接取、完成和发奖。",
-        "史诗线：任务链可接可玩，门禁和阶段推进正常。",
-        "燃烧者：任务正常刷出，19 类燃烧者按真实势力、舰型和掉落归属修正。",
-        "评级死亡空间：50 个站点模板完成修复，门链、刷怪、监察官和奖励可用；按评级限制最大舰级。",
-        "远征：70 条远征链可逐节推进，最长 7 节，支持 24 小时清理和末节监察官。",
-        "海盗要塞：全服自动刷新，可组队攻打；含响应舰队、增援舰队、赏金、装甲舱和残骸。",
-        "海盗叛乱：五个系统可推进腐化或镇压，据点可攻打并结算忠诚点。",
-        "阵营玩法和战役：民兵归属、领地设施、战役目标、军事行动和忠诚点结算可用。",
-        "通用修复：任务目标、敌人编成、势力归属、门禁、场景、奖励和完成判定均已校准。"
-      ],
-      "history": [],
-      "id": "mission-content-repair",
-      "publishedAt": "2026-12-12",
-      "readme": [
-        "L1-L5 安全任务以及物流、采矿、科研任务可正常接取和完成；物流、采矿、科研按代理人等级分档，三处安全任务按核实内容定点修正。",
-        "故事线在完成 16 个同势力同等级任务后正常触发并发放奖励。史诗线可正常接取和推进，阶段门禁与完成判定已修复。",
-        "燃烧者任务可正常刷出和完成，19 类燃烧者按任务数据中的真实势力、舰型和归属修正，避免套错势力或掉落。",
-        "50 个评级死亡空间模板完成修复，门链、房间敌人、监察官和奖励可用；按评级限制最大舰级，超限拒绝、低限允许。",
-        "70 条远征链可正常触发和逐节推进，最长 7 节；支持 24 小时时限清理，末节有监察官波次，完成后正常结算。",
-        "海盗要塞会自动刷新，可组队攻打；受到攻击后按阶段召唤响应舰队和增援，摧毁后结算赏金、装甲舱和残骸。",
-        "海盗叛乱在五个系统内推进，玩家可通过腐化或镇压提升阶段，阶段提升后暴露海盗据点，摧毁后结算忠诚点。",
-        "阵营战争支持民兵归属、领地设施和忠诚点结算；阵营战役支持多阶段目标、军事行动和奖励结算。",
-        "感谢 materal 大佬、一闪一闪亮晶大佬和柯南大佬提供任务修复内容与任务数据。"
-      ],
-      "repo": "https://github.com/jealous123456789/evejs-mod-mission-content-repair",
-      "requiresRestart": true,
-      "sha256": "14431ab08bbc6dd469a1edf613489adc93ba61c5f2d4300f9daa42abeb95cf8c",
-      "sizeBytes": 21144639,
-      "tags": [
-        "任务",
-        "修复",
-        "职业代理人",
-        "安全代理人",
-        "史诗线"
-      ],
-      "version": "1.3.9",
-      "source": "jealous123456789/evejs-mod-mission-content-repair",
-      "downloads": 3254,
-      "cdnHits": 6
     },
     {
       "author": {
@@ -1940,7 +1940,7 @@
       ],
       "version": "0.3.0",
       "source": "xxxuan42/evejs-mod-corp-ai",
-      "downloads": 373,
+      "downloads": 377,
       "cdnHits": 0
     },
     {
@@ -1988,7 +1988,7 @@
       ],
       "version": "0.2.2",
       "source": "HotshotGOGOGO/evejs-mod-corp-ai-console",
-      "downloads": 105,
+      "downloads": 110,
       "cdnHits": 0
     },
     {
@@ -2034,7 +2034,7 @@
       ],
       "version": "0.1.9",
       "source": "HotshotGOGOGO/evejs-mod-corp-ai-combat",
-      "downloads": 259,
+      "downloads": 265,
       "cdnHits": 0
     },
     {
@@ -2087,7 +2087,7 @@
       ],
       "version": "1.0.2",
       "source": "HotshotGOGOGO/evejs-mod-corp-mining",
-      "downloads": 101,
+      "downloads": 107,
       "cdnHits": 0
     },
     {
@@ -2134,7 +2134,7 @@
       ],
       "version": "1.6.4",
       "source": "JUZIMandarin/evejs-mod-evejs-sleeper-drifters",
-      "downloads": 859,
+      "downloads": 861,
       "cdnHits": 0
     },
     {
@@ -2179,7 +2179,7 @@
       ],
       "version": "1.2.0",
       "source": "xxxuan42/evejs-mod-evejs-moonscan-all",
-      "downloads": 643,
+      "downloads": 644,
       "cdnHits": 6
     },
     {
@@ -2466,7 +2466,7 @@
       ],
       "version": "1.0.0",
       "source": "Mimataer/evejs-mod-evejs-da-fei-yu-zhu-quan-bu-shu",
-      "downloads": 232,
+      "downloads": 234,
       "cdnHits": 0
     },
     {
@@ -2519,7 +2519,7 @@
       ],
       "version": "2.1.17",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory",
-      "downloads": 536,
+      "downloads": 541,
       "cdnHits": 0
     },
     {
@@ -2569,7 +2569,7 @@
       "tags": [],
       "version": "1.1.1",
       "source": "huihuangdi/evejs-mod-fsd-hub",
-      "downloads": 157,
+      "downloads": 158,
       "cdnHits": 0
     },
     {
@@ -2665,7 +2665,7 @@
       ],
       "version": "1.8.0",
       "source": "xxxuan42/evejs-mod-evejs-missile-retarget",
-      "downloads": 396,
+      "downloads": 397,
       "cdnHits": 0
     },
     {
@@ -2815,7 +2815,7 @@
       ],
       "version": "5.2.1",
       "source": "JonnyTC/evejs-mod-evejs-colossus-capital-fit",
-      "downloads": 279,
+      "downloads": 280,
       "cdnHits": 0
     },
     {
@@ -2917,7 +2917,7 @@
       ],
       "version": "1.1.1",
       "source": "kuroneko-lice/evejs-mod-evejs-shi-chang-jia-ge-xin-xi-tong-bu",
-      "downloads": 478,
+      "downloads": 480,
       "cdnHits": 0
     },
     {
@@ -3115,7 +3115,7 @@
       ],
       "version": "1.1.1",
       "source": "GH301/evejs-mod-evejs-anomaly-rewards",
-      "downloads": 341,
+      "downloads": 342,
       "cdnHits": 0
     },
     {
@@ -3165,7 +3165,7 @@
       ],
       "version": "1.4.0",
       "source": "xxxuan42/evejs-mod-evejs-courier-ai",
-      "downloads": 583,
+      "downloads": 588,
       "cdnHits": 0
     },
     {
@@ -3206,7 +3206,7 @@
       "tags": [],
       "version": "0.2.2",
       "source": "xuenaimiao/evejs-mod-evejs-perf-fix",
-      "downloads": 611,
+      "downloads": 612,
       "cdnHits": 0
     },
     {
@@ -3259,7 +3259,7 @@
       ],
       "version": "1.0.2",
       "source": "jealous123456789/evejs-mod-overview-display-fix",
-      "downloads": 981,
+      "downloads": 984,
       "cdnHits": 0
     },
     {
@@ -3503,7 +3503,7 @@
       ],
       "version": "1.3.4",
       "source": "xxxuan42/evejs-mod-evejs-auto-mining-compression",
-      "downloads": 798,
+      "downloads": 800,
       "cdnHits": 12
     },
     {
@@ -3641,7 +3641,7 @@
       ],
       "version": "1.1.3",
       "source": "xxxuan42/evejs-mod-evejs-stargate-jump-anywhere",
-      "downloads": 330,
+      "downloads": 332,
       "cdnHits": 0
     },
     {
@@ -3982,7 +3982,7 @@
         "name": "普罗旺斯煎饼果子"
       },
       "category": "玩法",
-      "changelog": "修复海量掉落划分",
+      "changelog": "增加了海盗要塞的相关掉落",
       "conflicts": [
         "npc-loot-rules-261028",
         "npc-loot-rules"
@@ -3994,7 +3994,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/jealous123456789/evejs-mod-better-loot/releases/download/v1.1.7/better-loot-1.1.7.zip"
+          "url": "https://github.com/jealous123456789/evejs-mod-better-loot/releases/download/v1.1.8/better-loot-1.1.8.zip"
         }
       ],
       "evejsVersions": [
@@ -4037,16 +4037,16 @@
       ],
       "repo": "https://github.com/jealous123456789/evejs-mod-better-loot",
       "requiresRestart": true,
-      "sha256": "3fa33af2dd11b7d00140e7a8eef9aa60f60393321f70e8c36a2845dc58682662",
-      "sizeBytes": 442930,
+      "sha256": "a0b835968dbd5b67965042d968c80bd5b8ef074160be31e8170595a672e70ce0",
+      "sizeBytes": 498492,
       "tags": [
         "掉落",
         "平衡",
         "修复"
       ],
-      "version": "1.1.7",
+      "version": "1.1.8",
       "source": "jealous123456789/evejs-mod-better-loot",
-      "downloads": 1147,
+      "downloads": 1209,
       "cdnHits": 6
     },
     {
@@ -4106,7 +4106,7 @@
       ],
       "version": "1.0.4",
       "source": "jealous123456789/evejs-mod-industry-job-slots",
-      "downloads": 467,
+      "downloads": 469,
       "cdnHits": 0
     },
     {
@@ -4152,7 +4152,7 @@
       ],
       "version": "1.0.1",
       "source": "HotshotGOGOGO/evejs-mod-evejs-moon-ore-belt-grade",
-      "downloads": 48,
+      "downloads": 50,
       "cdnHits": 0
     },
     {
@@ -4212,7 +4212,7 @@
       ],
       "version": "3.2.0",
       "source": "Jasper377/evejs-mod-evejs-racks16",
-      "downloads": 677,
+      "downloads": 678,
       "cdnHits": 0
     },
     {
@@ -4259,7 +4259,7 @@
       ],
       "version": "1.3.2",
       "source": "xxxuan42/evejs-mod-evejs-industrial-module-fast-cycle",
-      "downloads": 531,
+      "downloads": 535,
       "cdnHits": 6
     },
     {
@@ -4360,7 +4360,7 @@
       "tags": [],
       "version": "1.6.5",
       "source": "Mimataer/evejs-mod-evejs-xin-shi-li-chuan",
-      "downloads": 169,
+      "downloads": 191,
       "cdnHits": 0
     },
     {
@@ -4513,7 +4513,7 @@
       ],
       "version": "1.8.3",
       "source": "xxxuan42/evejs-mod-evejs-mobile-tractor-enhancement",
-      "downloads": 365,
+      "downloads": 368,
       "cdnHits": 0
     },
     {
@@ -4553,7 +4553,7 @@
       "tags": [],
       "version": "1.6.0",
       "source": "Jasper377/evejs-mod-evejs-acspecialbattleship",
-      "downloads": 740,
+      "downloads": 741,
       "cdnHits": 0
     },
     {
@@ -4605,7 +4605,7 @@
       ],
       "version": "1.0.4",
       "source": "jealous123456789/evejs-mod-belt-respawn-cooldown",
-      "downloads": 629,
+      "downloads": 633,
       "cdnHits": 0
     },
     {
@@ -4661,7 +4661,7 @@
       ],
       "version": "1.0.18",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-shenqi-class",
-      "downloads": 55,
+      "downloads": 58,
       "cdnHits": 0
     },
     {
@@ -4714,7 +4714,7 @@
       ],
       "version": "1.0.0",
       "source": "xfeiyu4008/evejs-mod-evejs-perfect-mutation-261028",
-      "downloads": 250,
+      "downloads": 251,
       "cdnHits": 0
     },
     {
@@ -4770,7 +4770,7 @@
       ],
       "version": "1.0.3",
       "source": "jealous123456789/evejs-mod-chat-edge-lane-fix",
-      "downloads": 463,
+      "downloads": 464,
       "cdnHits": 0
     },
     {
@@ -4833,7 +4833,7 @@
       ],
       "version": "1.1.1",
       "source": "jealous123456789/evejs-mod-evejs-logo-manager",
-      "downloads": 360,
+      "downloads": 361,
       "cdnHits": 0
     },
     {
@@ -4886,7 +4886,7 @@
       ],
       "version": "1.0.3",
       "source": "jealous123456789/evejs-mod-autopilot-warp-zero",
-      "downloads": 613,
+      "downloads": 616,
       "cdnHits": 0
     },
     {
@@ -5002,7 +5002,7 @@
       ],
       "version": "1.2.4",
       "source": "jealous123456789/evejs-mod-pi-manager",
-      "downloads": 740,
+      "downloads": 741,
       "cdnHits": 2
     },
     {
@@ -5058,7 +5058,7 @@
       "tags": [],
       "version": "0.1.4",
       "source": "MateralCMX/evejs-mod-ship-operations-assistant",
-      "downloads": 146,
+      "downloads": 147,
       "cdnHits": 0
     },
     {
@@ -5218,7 +5218,7 @@
       ],
       "version": "1.0.13",
       "source": "lxm970112-hub/evejs-mod-evejs-jian-dui-zhi-hui",
-      "downloads": 129,
+      "downloads": 131,
       "cdnHits": 0
     },
     {
@@ -5265,7 +5265,7 @@
       ],
       "version": "1.0.20",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-lanjing-class",
-      "downloads": 240,
+      "downloads": 243,
       "cdnHits": 0
     },
     {
@@ -5319,7 +5319,7 @@
       ],
       "version": "1.1.0",
       "source": "lxm970112-hub/evejs-mod-evejs-wormhole-anomaly-repair-261028",
-      "downloads": 283,
+      "downloads": 284,
       "cdnHits": 0
     },
     {
@@ -5501,7 +5501,7 @@
       ],
       "version": "1.24.0",
       "source": "xxxuan42/evejs-mod-evejs-jumpdrive-to-star",
-      "downloads": 858,
+      "downloads": 859,
       "cdnHits": 9
     },
     {
@@ -5546,7 +5546,7 @@
       ],
       "version": "1.3.0",
       "source": "Mimataer/evejs-mod-evejs-yuan-zheng",
-      "downloads": 943,
+      "downloads": 946,
       "cdnHits": 0
     },
     {
@@ -5591,7 +5591,7 @@
       ],
       "version": "1.0.4",
       "source": "kokoandqiong/evejs-mod-evejs-tie-qi-zhong-wu-shang-hai-xiu-fu",
-      "downloads": 431,
+      "downloads": 432,
       "cdnHits": 0
     },
     {
@@ -5641,7 +5641,7 @@
       ],
       "version": "1.0.5",
       "source": "lxm970112-hub/evejs-mod-evejs-tie-qi-hu-hang",
-      "downloads": 395,
+      "downloads": 396,
       "cdnHits": 0
     },
     {
@@ -5692,14 +5692,14 @@
       ],
       "version": "1.0.27",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-molang-class",
-      "downloads": 386,
+      "downloads": 389,
       "cdnHits": 0
     }
   ],
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "Lxo1NHGDaiDk9Q6zrPApowSXlSEznSKB2Z/SIErop3VEbuUX5PnrwH4CW2NerJFfmy3oAfephgEbB/DuGYoICQ==",
-    "signedAt": "2026-12-12T02:58:42.154Z"
+    "sig": "Hu6hJIh7N+NzUktmTXdJrHftcFaNOSlJpBfX5i5adwn7HQqEQDspAEZC5gPd1fzaz6pBgGovoCFALx3SKaL0Cg==",
+    "signedAt": "2026-12-12T09:58:10.994Z"
   }
 }
