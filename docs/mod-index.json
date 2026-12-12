@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-12T02:38:08.049Z",
+  "publishedAt": "2026-12-12T02:55:14.880Z",
   "mods": [
     {
       "author": {
@@ -1798,7 +1798,7 @@
       ],
       "version": "1.3.8",
       "source": "jealous123456789/evejs-mod-mission-content-repair",
-      "downloads": 3253,
+      "downloads": 3254,
       "cdnHits": 6
     },
     {
@@ -3982,7 +3982,7 @@
         "name": "普罗旺斯煎饼果子"
       },
       "category": "玩法",
-      "changelog": "",
+      "changelog": "修复海量掉落划分",
       "conflicts": [
         "npc-loot-rules-261028",
         "npc-loot-rules"
@@ -3994,7 +3994,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/jealous123456789/evejs-mod-better-loot/releases/download/v1.1.6/better-loot-1.1.6.zip"
+          "url": "https://github.com/jealous123456789/evejs-mod-better-loot/releases/download/v1.1.7/better-loot-1.1.7.zip"
         }
       ],
       "evejsVersions": [
@@ -4021,7 +4021,7 @@
       ],
       "history": [],
       "id": "better-loot",
-      "publishedAt": "2026-12-04",
+      "publishedAt": "2026-12-12",
       "readme": [
         "普通敌人只掉普通装备、弹药与杂货，不会掉势力、官员或死亡空间装备。空残骸率和件数维持原样。",
         "指挥官掉 1 到 3 件势力装备和势力弹药，装备不重复，不再出现一次掉一整船的情况。",
@@ -4037,14 +4037,14 @@
       ],
       "repo": "https://github.com/jealous123456789/evejs-mod-better-loot",
       "requiresRestart": true,
-      "sha256": "b4a1f21e77bbfa0ac8a8ef533375d04fd4cedfd822240afc316bc8f3fb2b0ebb",
-      "sizeBytes": 476292,
+      "sha256": "3fa33af2dd11b7d00140e7a8eef9aa60f60393321f70e8c36a2845dc58682662",
+      "sizeBytes": 442930,
       "tags": [
         "掉落",
         "平衡",
         "修复"
       ],
-      "version": "1.1.6",
+      "version": "1.1.7",
       "source": "jealous123456789/evejs-mod-better-loot",
       "downloads": 1147,
       "cdnHits": 6
@@ -4360,7 +4360,7 @@
       "tags": [],
       "version": "1.6.5",
       "source": "Mimataer/evejs-mod-evejs-xin-shi-li-chuan",
-      "downloads": 166,
+      "downloads": 169,
       "cdnHits": 0
     },
     {
@@ -5699,7 +5699,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "t4PtnvELaoXtFA8UWZ5DUSObh8NrJ6gzOK5oB7cahqpi9fG/bO6eoBj1nEOUWQ3G2O9g4f5u5jQNItQSeAr8Cg==",
-    "signedAt": "2026-12-12T02:38:08.056Z"
+    "sig": "nsRtAtV5KrYaqeu7bp4mP8Y310GfSsUw4wEJWZKV7ImD7IwRDCSpShDJensaI+B5Guj/YQJN8p5lmHFSLjRZDA==",
+    "signedAt": "2026-12-12T02:55:14.885Z"
   }
 }
