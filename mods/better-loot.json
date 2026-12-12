@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/jealous123456789/evejs-mod-better-loot/releases/download/v1.1.8/better-loot-1.1.8.zip"
+      "url": "https://github.com/jealous123456789/evejs-mod-better-loot/releases/download/v1.1.9/better-loot-1.1.9.zip"
     }
   ],
   "id": "better-loot",
   "publishedAt": "2026-12-12",
   "schemaVersion": 1,
-  "sha256": "a0b835968dbd5b67965042d968c80bd5b8ef074160be31e8170595a672e70ce0",
-  "sizeBytes": 498492,
+  "sha256": "35e705d385d101fb1f7349d435b075d4c0ba6f02d9f6f57cb663953eac1c9174",
+  "sizeBytes": 497168,
   "source": "jealous123456789/evejs-mod-better-loot",
-  "submittedAt": "2026-12-12T09:54:19.360Z",
-  "version": "1.1.8"
+  "submittedAt": "2026-12-12T17:13:49.563Z",
+  "version": "1.1.9"
 }
