@@ -1,20 +1,21 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1796425979677,
+  "generatedAt": 1797046483362,
   "modId": "better-loot",
   "reviews": [],
   "stars": {
-    "count": 4,
+    "count": 5,
     "keys": [
       "f7363ebbc238",
       "bc816da2a7bc",
       "24c727dcf298",
-      "7574e147149e"
+      "7574e147149e",
+      "5cbd4a76f7f7"
     ]
   },
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "Cl24g5iqdpsSEptcJkWyWeir0T4K4Kei7bqz+HFOdgaZiKDw7+r6QVXo8VBk4blNtJBNt7bNM4WqTU3o8S5lAQ=="
+    "sig": "RAm2coWB0ZrscBtIPpevMqU0SNezJbqCE/GNJKhIzxrdXdQ3ujI/Hj7m63aTx0WxvPAd0m5S4Cl/V6zIi3zqBw=="
   }
 }

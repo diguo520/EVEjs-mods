@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": 1797047534781,
+  "modId": "evejs-industrial-module-fast-cycle",
+  "reviews": [],
+  "stars": {
+    "count": 1,
+    "keys": [
+      "5cbd4a76f7f7"
+    ]
+  },
+  "signature": {
+    "alg": "ed25519",
+    "keyId": "evejs-ratings-2026-10-01",
+    "sig": "WclvefFKSho8RD15Mls/qPhAQdww8s3kTeB/slKjSHP/2sl2huBv/p+aGEcxTvLDau7nTMZixN++31VOYXpxBw=="
+  }
+}

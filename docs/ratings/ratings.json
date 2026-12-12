@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1796971204641,
+  "generatedAt": 1797048925401,
   "mods": {
     "belt-respawn-cooldown": {
       "stars": 1,
@@ -17,17 +17,17 @@
       ]
     },
     "better-loot": {
-      "stars": 4,
+      "stars": 5,
       "comments": 0,
       "average": 5,
-      "count": 4,
+      "count": 5,
       "withText": 0,
       "histogram": [
         0,
         0,
         0,
         0,
-        4
+        5
       ]
     },
     "bug-fixes": {
@@ -115,17 +115,17 @@
       ]
     },
     "evejs-auto-mining-compression": {
-      "stars": 2,
+      "stars": 3,
       "comments": 0,
       "average": 5,
-      "count": 2,
+      "count": 3,
       "withText": 0,
       "histogram": [
         0,
         0,
         0,
         0,
-        2
+        3
       ]
     },
     "evejs-autolockfire": {
@@ -171,17 +171,17 @@
       ]
     },
     "evejs-bastion-10s": {
-      "stars": 1,
+      "stars": 2,
       "comments": 0,
       "average": 5,
-      "count": 1,
+      "count": 2,
       "withText": 0,
       "histogram": [
         0,
         0,
         0,
         0,
-        1
+        2
       ]
     },
     "evejs-courier-ai": {
@@ -260,6 +260,20 @@
       "average": 5,
       "count": 1,
       "withText": 2,
+      "histogram": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "evejs-industrial-module-fast-cycle": {
+      "stars": 1,
+      "comments": 0,
+      "average": 5,
+      "count": 1,
+      "withText": 0,
       "histogram": [
         0,
         0,
@@ -492,6 +506,20 @@
         2
       ]
     },
+    "evejs-tie-qi-hu-hang": {
+      "stars": 1,
+      "comments": 0,
+      "average": 5,
+      "count": 1,
+      "withText": 0,
+      "histogram": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
     "evejs-wa-kuang": {
       "stars": 1,
       "comments": 4,
@@ -521,17 +549,17 @@
       ]
     },
     "gm-menu-localization": {
-      "stars": 2,
+      "stars": 3,
       "comments": 0,
       "average": 5,
-      "count": 2,
+      "count": 3,
       "withText": 0,
       "histogram": [
         0,
         0,
         0,
         0,
-        2
+        3
       ]
     },
     "jita-night-market": {
@@ -563,17 +591,17 @@
       ]
     },
     "mission-content-repair": {
-      "stars": 15,
+      "stars": 17,
       "comments": 8,
       "average": 5,
-      "count": 15,
+      "count": 17,
       "withText": 8,
       "histogram": [
         0,
         0,
         0,
         0,
-        15
+        17
       ]
     },
     "mobile-tractor-enhancement": {
@@ -720,6 +748,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "mH10g7BBiGxCJ0gxC8vIlWdenxriXTdGa0r3azQcN/ShZC7r1OwcJmKVASgIMoZ8QQSbSOmbKXhFz7ahvysuBA=="
+    "sig": "FYuVNXaYZwO38rAKzlSu2vOcu7qRVjJ1RYYvtltLgBcJwyJ0H3xOUEaYKKbXmXaFsHm6CXld1NZJx/KPu3TrBA=="
   }
 }

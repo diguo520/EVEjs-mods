@@ -1,18 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1795883130154,
+  "generatedAt": 1796996917302,
   "modId": "gm-menu-localization",
   "reviews": [],
   "stars": {
-    "count": 2,
+    "count": 3,
     "keys": [
       "d77992a5c523",
-      "d35a84ad3c70"
+      "d35a84ad3c70",
+      "e65eaf0fa738"
     ]
   },
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "0lnSceOBT17UEH2JGhjPDLD6icKhNQ/Yjo/z+vthAUyoqnP4ypx66U5nQWYoiyByyqXRSG8EH+Gf1TKlvi++AA=="
+    "sig": "fo+uEoc7DUG12WMRXiB0vO+dv73R/xfnQi03SjXkzBGVIX1lQ3qDOCwv2rDWzQMmqkr1Tr0PHJ+V5LXruDxzDw=="
   }
 }

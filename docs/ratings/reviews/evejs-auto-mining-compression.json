@@ -1,18 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1795733090737,
+  "generatedAt": 1797047574763,
   "modId": "evejs-auto-mining-compression",
   "reviews": [],
   "stars": {
-    "count": 2,
+    "count": 3,
     "keys": [
       "d6eb99d6e65a",
-      "bc816da2a7bc"
+      "bc816da2a7bc",
+      "5cbd4a76f7f7"
     ]
   },
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "fZZbN4GrxDnEKaYcQmB3wj7NJwyGrYaUpteqhkgFI/iS27PpGbBT5jbWvr7f8oa09v7QnXZlao3azeEc2urWBA=="
+    "sig": "DwYLVZtrtSTROv0Yb+KKISOfJ8SHRoBUQSOVYiuusKICZ2pLT7RmWlPDaXzwTYHPWbFQUma1jRJMgDmI6ephAA=="
   }
 }

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": 1797047506631,
+  "modId": "evejs-tie-qi-hu-hang",
+  "reviews": [],
+  "stars": {
+    "count": 1,
+    "keys": [
+      "5cbd4a76f7f7"
+    ]
+  },
+  "signature": {
+    "alg": "ed25519",
+    "keyId": "evejs-ratings-2026-10-01",
+    "sig": "f3xVm1cPQTEcjjibl/NKexjkQkGycwAUkNJT+wvdnAWDqj5LaZY9kEgxvgPiy0PWFfiYPBVKPlZsVq1VOKMKAw=="
+  }
+}
