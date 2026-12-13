@@ -1,0 +1,24 @@
+{
+  "author": {
+    "id": "au-mwxotp20bv4k",
+    "keyId": "87dd14afef14",
+    "name": "廻"
+  },
+  "displayName": "舰船影印铁骑工坊",
+  "downloadParts": null,
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/wbllm99199/evejs-mod-ship-fighter-conversion/releases/download/v0.1.12/ship-fighter-conversion-0.1.12.zip"
+    }
+  ],
+  "id": "ship-fighter-conversion",
+  "publishedAt": "2026-12-13",
+  "schemaVersion": 1,
+  "sha256": "5843dff1c6da684cd20b13c970d0be41ea255a0ffdfb2127f1ac50f2d7ac8e3f",
+  "sizeBytes": 78641,
+  "source": "wbllm99199/evejs-mod-ship-fighter-conversion",
+  "submittedAt": "2026-12-13T08:11:07.716Z",
+  "version": "0.1.12"
+}
