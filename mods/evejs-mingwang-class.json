@@ -1,0 +1,24 @@
+{
+  "author": {
+    "id": "au-mwxs4qg1v75i",
+    "keyId": "8596438f3c87",
+    "name": "神秘大肥鱼"
+  },
+  "displayName": "冥王级超级航母",
+  "downloadParts": null,
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class/releases/download/v1.2.23/evejs-mingwang-class-1.2.23.zip"
+    }
+  ],
+  "id": "evejs-mingwang-class",
+  "publishedAt": "2026-12-13",
+  "schemaVersion": 1,
+  "sha256": "346ec0085b30ec1839d14351a9518f936b25daf92f3599326d94836ed00be3d7",
+  "sizeBytes": 619090,
+  "source": "moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class",
+  "submittedAt": "2026-12-13T12:43:56.006Z",
+  "version": "1.2.23"
+}
