@@ -4,21 +4,21 @@
     "keyId": "8596438f3c87",
     "name": "神秘大肥鱼"
   },
-  "displayName": "大肥鱼武装库（十件装备 + 神祇级效果基线）",
+  "displayName": "大肥鱼武装库（十五件装备 + 冥王级基线）",
   "downloadParts": null,
   "downloadUrls": [
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory/releases/download/v2.1.17/evejs-dafeiyu-armory-2.1.17.zip"
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory/releases/download/v2.3.5/evejs-dafeiyu-armory-2.3.5.zip"
     }
   ],
   "id": "evejs-dafeiyu-armory",
-  "publishedAt": "2026-12-11",
+  "publishedAt": "2026-12-13",
   "schemaVersion": 1,
-  "sha256": "e43a2424274a14ab4e79ed95ce2dadf15e097648883d4561c48dd3895d4df4bf",
-  "sizeBytes": 15355910,
+  "sha256": "4eabda1f8e32d4732b331b80b20de812c679e2bfaf8cbc0e25dc9ae6decdd8e0",
+  "sizeBytes": 15447879,
   "source": "moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory",
-  "submittedAt": "2026-12-11T07:10:43.404Z",
-  "version": "2.1.17"
+  "submittedAt": "2026-12-13T12:35:44.317Z",
+  "version": "2.3.5"
 }
