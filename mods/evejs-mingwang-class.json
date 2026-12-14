@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class/releases/download/v1.2.25/evejs-mingwang-class-1.2.25.zip"
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class/releases/download/v1.2.28/evejs-mingwang-class-1.2.28.zip"
     }
   ],
   "id": "evejs-mingwang-class",
-  "publishedAt": "2026-12-13",
+  "publishedAt": "2026-12-14",
   "schemaVersion": 1,
-  "sha256": "e2a9b3ffa1664400c94d67073fe2488e0921c34638c2c54a99bc2df020f387e7",
-  "sizeBytes": 651959,
+  "sha256": "a2905d3631e31d630bad09290e0013b6ab9f5b6f2ced0832a08a2040d250ddf2",
+  "sizeBytes": 640601,
   "source": "moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class",
-  "submittedAt": "2026-12-13T13:38:24.236Z",
-  "version": "1.2.25"
+  "submittedAt": "2026-12-14T11:11:45.671Z",
+  "version": "1.2.28"
 }
