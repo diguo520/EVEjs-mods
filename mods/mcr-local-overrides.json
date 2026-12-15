@@ -1,0 +1,24 @@
+{
+  "author": {
+    "id": "au-mxp2ja1ctg4e",
+    "keyId": "3eb009798a59",
+    "name": "SSR"
+  },
+  "displayName": "本地定制补丁集（MCR Overrides）",
+  "downloadParts": null,
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/STSRFF/evejs-mod-mcr-local-overrides/releases/download/v1.0.0/mcr-local-overrides-1.0.0.zip"
+    }
+  ],
+  "id": "mcr-local-overrides",
+  "publishedAt": "2026-12-15",
+  "schemaVersion": 1,
+  "sha256": "5ed241e01457628690f9f6d5fec12410c6380dd72a6a095967d150ba064d6942",
+  "sizeBytes": 1229390,
+  "source": "STSRFF/evejs-mod-mcr-local-overrides",
+  "submittedAt": "2026-12-15T19:07:09.353Z",
+  "version": "1.0.0"
+}
