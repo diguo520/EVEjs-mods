@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/wbllm99199/evejs-mod-fighter-auto-engage/releases/download/v2.5.1/fighter-auto-engage-2.5.1.zip"
+      "url": "https://github.com/wbllm99199/evejs-mod-fighter-auto-engage/releases/download/v2.6.0/fighter-auto-engage-2.6.0.zip"
     }
   ],
   "id": "fighter-auto-engage",
-  "publishedAt": "2026-12-15",
+  "publishedAt": "2026-12-16",
   "schemaVersion": 1,
-  "sha256": "9b615e93e7b308fe56c3ccaa039e54eccd2b3000d5d499a0af0da7459e5e337a",
-  "sizeBytes": 57607,
+  "sha256": "2bd349946f00f7ddb336cab8b316abb51f7b1e08d460a348875a71e1d35b5895",
+  "sizeBytes": 63071,
   "source": "wbllm99199/evejs-mod-fighter-auto-engage",
-  "submittedAt": "2026-12-15T18:00:58.865Z",
-  "version": "2.5.1"
+  "submittedAt": "2026-12-16T20:05:49.059Z",
+  "version": "2.6.0"
 }
