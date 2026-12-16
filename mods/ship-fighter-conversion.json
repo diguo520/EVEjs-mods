@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/wbllm99199/evejs-mod-ship-fighter-conversion/releases/download/v0.1.14/ship-fighter-conversion-0.1.14.zip"
+      "url": "https://github.com/wbllm99199/evejs-mod-ship-fighter-conversion/releases/download/v0.2.2/ship-fighter-conversion-0.2.2.zip"
     }
   ],
   "id": "ship-fighter-conversion",
-  "publishedAt": "2026-12-13",
+  "publishedAt": "2026-12-16",
   "schemaVersion": 1,
-  "sha256": "05513c63b40fd6d1c17a6cb24d2c5f0d3e73813042fbb2c3955ebb621e37401c",
-  "sizeBytes": 83607,
+  "sha256": "fa620a31e7a90fa7e1ecd17af0f1dde128a813804a447315ed9dfb4a1a3aea8e",
+  "sizeBytes": 93868,
   "source": "wbllm99199/evejs-mod-ship-fighter-conversion",
-  "submittedAt": "2026-12-13T17:05:48.441Z",
-  "version": "0.1.14"
+  "submittedAt": "2026-12-16T20:02:48.523Z",
+  "version": "0.2.2"
 }
