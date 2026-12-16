@@ -1,0 +1,24 @@
+{
+  "author": {
+    "id": "au-mxfxk33tzq5k",
+    "keyId": "1035a1ad7986",
+    "name": "TTA"
+  },
+  "displayName": "NPC 舰队召唤",
+  "downloadParts": null,
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/shilei8206/evejs-mod-evejs-npc-fleet-summon/releases/download/v2.0.0/evejs-npc-fleet-summon-2.0.0.zip"
+    }
+  ],
+  "id": "evejs-npc-fleet-summon",
+  "publishedAt": "2026-12-16",
+  "schemaVersion": 1,
+  "sha256": "d09b62f9812801ffa4bb26c67ee46abbdd32174aba8a4fe1fade564904f2f473",
+  "sizeBytes": 77861,
+  "source": "shilei8206/evejs-mod-evejs-npc-fleet-summon",
+  "submittedAt": "2026-12-16T07:01:08.396Z",
+  "version": "2.0.0"
+}
