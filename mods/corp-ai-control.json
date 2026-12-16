@@ -1,0 +1,24 @@
+{
+  "author": {
+    "id": "au-mxk2yi3k5zks",
+    "keyId": "3303b91165c1",
+    "name": "没名堂"
+  },
+  "displayName": "军团AI控制",
+  "downloadParts": null,
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/HotshotGOGOGO/evejs-mod-corp-ai-control/releases/download/v1.0.0/corp-ai-control-1.0.0.zip"
+    }
+  ],
+  "id": "corp-ai-control",
+  "publishedAt": "2026-12-16",
+  "schemaVersion": 1,
+  "sha256": "35d28620f9112659ce980b26c47c15c970c5c6b05e7e992eac5ffac7145818b2",
+  "sizeBytes": 231132,
+  "source": "HotshotGOGOGO/evejs-mod-corp-ai-control",
+  "submittedAt": "2026-12-16T06:53:27.288Z",
+  "version": "1.0.0"
+}
