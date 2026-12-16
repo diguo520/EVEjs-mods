@@ -1,0 +1,24 @@
+{
+  "author": {
+    "id": "au-mxorr4v0fy6q",
+    "keyId": "590cca4b8a2a",
+    "name": "Aiby"
+  },
+  "displayName": "服务端文本汉化",
+  "downloadParts": null,
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/xuejiurong-art/evejs-mod-server-text-zh/releases/download/v1.0.0/server-text-zh-1.0.0.zip"
+    }
+  ],
+  "id": "server-text-zh",
+  "publishedAt": "2026-12-16",
+  "schemaVersion": 1,
+  "sha256": "2c94c44fb75ddedc9391d1d95caaa17583d6ef0fb25a61aca49d0b4b98fd9a2f",
+  "sizeBytes": 65299,
+  "source": "xuejiurong-art/evejs-mod-server-text-zh",
+  "submittedAt": "2026-12-16T00:50:14.150Z",
+  "version": "1.0.0"
+}
