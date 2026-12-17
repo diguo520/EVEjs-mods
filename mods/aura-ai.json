@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/xuejiurong-art/evejs-mod-aura-ai/releases/download/v1.0.1/aura-ai-1.0.1.zip"
+      "url": "https://github.com/xuejiurong-art/evejs-mod-aura-ai/releases/download/v1.0.2/aura-ai-1.0.2.zip"
     }
   ],
   "id": "aura-ai",
   "publishedAt": "2026-12-17",
   "schemaVersion": 1,
-  "sha256": "f27257e184c1a989d7565604ec5af3136ab0e97b9f69d910a05b5f66c9e97196",
-  "sizeBytes": 32224,
+  "sha256": "bbc27177a1c900c260cd678cc2e15d145e182f709cc57442926ac94dcd0def9a",
+  "sizeBytes": 34022,
   "source": "xuejiurong-art/evejs-mod-aura-ai",
-  "submittedAt": "2026-12-17T08:47:41.900Z",
-  "version": "1.0.1"
+  "submittedAt": "2026-12-17T09:33:16.237Z",
+  "version": "1.0.2"
 }
