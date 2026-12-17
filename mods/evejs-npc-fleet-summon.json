@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/shilei8206/evejs-mod-evejs-npc-fleet-summon/releases/download/v2.0.0/evejs-npc-fleet-summon-2.0.0.zip"
+      "url": "https://github.com/shilei8206/evejs-mod-evejs-npc-fleet-summon/releases/download/v2.0.1/evejs-npc-fleet-summon-2.0.1.zip"
     }
   ],
   "id": "evejs-npc-fleet-summon",
-  "publishedAt": "2026-12-16",
+  "publishedAt": "2026-12-17",
   "schemaVersion": 1,
-  "sha256": "d09b62f9812801ffa4bb26c67ee46abbdd32174aba8a4fe1fade564904f2f473",
-  "sizeBytes": 77861,
+  "sha256": "6e33a24240677e954084ea4ac0d2bc223225dfcc500d50c47fb9f2c9eb161777",
+  "sizeBytes": 80778,
   "source": "shilei8206/evejs-mod-evejs-npc-fleet-summon",
-  "submittedAt": "2026-12-16T07:01:08.396Z",
-  "version": "2.0.0"
+  "submittedAt": "2026-12-17T00:10:44.086Z",
+  "version": "2.0.1"
 }
