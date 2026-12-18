@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/xxxuan42/evejs-mod-corp-ai/releases/download/v0.3.2/corp-ai-0.3.2.zip"
+      "url": "https://github.com/xxxuan42/evejs-mod-corp-ai/releases/download/v0.3.3/corp-ai-0.3.3.zip"
     }
   ],
   "id": "corp-ai",
   "publishedAt": "2026-12-18",
   "schemaVersion": 1,
-  "sha256": "81b17e2817b7c445de72529ef776d1a6ecc5505611d53188b33ad0be2488480b",
-  "sizeBytes": 87803,
+  "sha256": "c60400a6f63eb38c14c13b340fb7b559caea3893ea7170970ba08c1084dac33e",
+  "sizeBytes": 91930,
   "source": "xxxuan42/evejs-mod-corp-ai",
-  "submittedAt": "2026-12-18T14:50:48.655Z",
-  "version": "0.3.2"
+  "submittedAt": "2026-12-18T16:11:06.928Z",
+  "version": "0.3.3"
 }
