@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/xxxuan42/evejs-mod-evejs-auto-mining-compression/releases/download/v1.3.4/evejs-auto-mining-compression-1.3.4.zip"
+      "url": "https://github.com/xxxuan42/evejs-mod-evejs-auto-mining-compression/releases/download/v1.3.5/evejs-auto-mining-compression-1.3.5.zip"
     }
   ],
   "id": "evejs-auto-mining-compression",
-  "publishedAt": "2026-12-01",
+  "publishedAt": "2026-12-18",
   "schemaVersion": 1,
-  "sha256": "f901a3602bce3b87e38d8913b8cdc56bb1749ecab3a1d4851d8bdde47a204bda",
-  "sizeBytes": 53007,
+  "sha256": "350453fe01082fedf789bedeab14dd12690548de195bc0047de37500f75a5848",
+  "sizeBytes": 57180,
   "source": "xxxuan42/evejs-mod-evejs-auto-mining-compression",
-  "submittedAt": "2026-12-01T13:37:37.662Z",
-  "version": "1.3.4"
+  "submittedAt": "2026-12-18T16:08:47.121Z",
+  "version": "1.3.5"
 }
