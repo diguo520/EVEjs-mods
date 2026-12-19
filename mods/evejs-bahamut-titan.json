@@ -1,0 +1,24 @@
+{
+  "author": {
+    "id": "au-mwxs4qg1v75i",
+    "keyId": "8596438f3c87",
+    "name": "神秘大肥鱼"
+  },
+  "displayName": "巴哈姆特级泰坦",
+  "downloadParts": null,
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-bahamut-titan/releases/download/v1.0.45/evejs-bahamut-titan-1.0.45.zip"
+    }
+  ],
+  "id": "evejs-bahamut-titan",
+  "publishedAt": "2026-12-19",
+  "schemaVersion": 1,
+  "sha256": "020e680d55a0acf3e362f868bb52ca353064c006feb101dbc755c27734ccd8d3",
+  "sizeBytes": 631911,
+  "source": "moyuxitypebigFatfish/evejs-mod-evejs-bahamut-titan",
+  "submittedAt": "2026-12-19T12:01:37.532Z",
+  "version": "1.0.45"
+}
