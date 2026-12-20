@@ -1,0 +1,24 @@
+{
+  "author": {
+    "id": "au-mxv663eisqx6",
+    "keyId": "9eed7c250f70",
+    "name": "人家很纯洁"
+  },
+  "displayName": "矿带体积倍数",
+  "downloadParts": null,
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/ewinted/evejs-mod-evejs-ore-volume-multiplier/releases/download/v1.0.1/evejs-ore-volume-multiplier-1.0.1.zip"
+    }
+  ],
+  "id": "evejs-ore-volume-multiplier",
+  "publishedAt": "2026-12-20",
+  "schemaVersion": 1,
+  "sha256": "6251b87cbba69ccd1b418d6f9376af6b254e4a6e4b7f17bfe6abb41d9e0636bd",
+  "sizeBytes": 15874,
+  "source": "ewinted/evejs-mod-evejs-ore-volume-multiplier",
+  "submittedAt": "2026-12-20T06:24:51.218Z",
+  "version": "1.0.1"
+}
