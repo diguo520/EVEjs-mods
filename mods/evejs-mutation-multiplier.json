@@ -1,0 +1,24 @@
+{
+  "author": {
+    "id": "au-mxv663eisqx6",
+    "keyId": "9eed7c250f70",
+    "name": "人家很纯洁"
+  },
+  "displayName": "突变效果倍数",
+  "downloadParts": null,
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/ewinted/evejs-mod-evejs-mutation-multiplier/releases/download/v1.0.1/evejs-mutation-multiplier-1.0.1.zip"
+    }
+  ],
+  "id": "evejs-mutation-multiplier",
+  "publishedAt": "2026-12-20",
+  "schemaVersion": 1,
+  "sha256": "677262b7d898e1e5ab738e275b5a6ac367b3e5a1af2b94b39cdac562e9907248",
+  "sizeBytes": 17338,
+  "source": "ewinted/evejs-mod-evejs-mutation-multiplier",
+  "submittedAt": "2026-12-20T06:22:35.029Z",
+  "version": "1.0.1"
+}
