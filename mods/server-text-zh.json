@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/xuejiurong-art/evejs-mod-server-text-zh/releases/download/v1.0.2/server-text-zh-1.0.2.zip"
+      "url": "https://github.com/xuejiurong-art/evejs-mod-server-text-zh/releases/download/v1.0.3/server-text-zh-1.0.3.zip"
     }
   ],
   "id": "server-text-zh",
-  "publishedAt": "2026-12-19",
+  "publishedAt": "2026-12-20",
   "schemaVersion": 1,
-  "sha256": "0ee51d2d20a02f7c92a8020a59c4bccca9e4b7c426d892f37950bcc74347bec8",
-  "sizeBytes": 124146,
+  "sha256": "bb222915b005f9c67ed0235a12a547111f6b3f8d66d0cf646bb7d4acf7ab2621",
+  "sizeBytes": 421000,
   "source": "xuejiurong-art/evejs-mod-server-text-zh",
-  "submittedAt": "2026-12-19T05:06:52.380Z",
-  "version": "1.0.2"
+  "submittedAt": "2026-12-20T01:43:03.355Z",
+  "version": "1.0.3"
 }
