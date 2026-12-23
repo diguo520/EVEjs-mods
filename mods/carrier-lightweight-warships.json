@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/Jason9269/evejs-mod-carrier-lightweight-warships/releases/download/v0.9/carrier-lightweight-warships-0.9.zip"
+      "url": "https://github.com/Jason9269/evejs-mod-carrier-lightweight-warships/releases/download/v0.92/carrier-lightweight-warships-0.92.zip"
     }
   ],
   "id": "carrier-lightweight-warships",
-  "publishedAt": "2026-12-22",
+  "publishedAt": "2026-12-23",
   "schemaVersion": 1,
-  "sha256": "9dffdb8d09197f2ca1eba831829ae698d630882a683ddc13db19c2fcf01f965a",
-  "sizeBytes": 212281664,
+  "sha256": "d1306a64bcdeeaf4d0e7334c05531817a037b754cb82880b9b6b66a390022df4",
+  "sizeBytes": 261869037,
   "source": "Jason9269/evejs-mod-carrier-lightweight-warships",
-  "submittedAt": "2026-12-22T09:49:03.260Z",
-  "version": "0.9"
+  "submittedAt": "2026-12-23T02:33:58.791Z",
+  "version": "0.92"
 }
