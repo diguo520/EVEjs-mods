@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/jealous123456789/evejs-mod-autopilot-warp-zero/releases/download/v1.0.3/autopilot-warp-zero-1.0.3.zip"
+      "url": "https://github.com/jealous123456789/evejs-mod-autopilot-warp-zero/releases/download/v1.0.4/autopilot-warp-zero-1.0.4.zip"
     }
   ],
   "id": "autopilot-warp-zero",
-  "publishedAt": "2026-12-01",
+  "publishedAt": "2026-12-24",
   "schemaVersion": 1,
-  "sha256": "455bc443da8480881817d245fdced40f4c6351871cfe8e1465d212a9799b0592",
-  "sizeBytes": 18358,
+  "sha256": "7b6320e8c1e926943619c155eed86ecb12dfe2f7e67695a64bbb02dc2213488c",
+  "sizeBytes": 24175,
   "source": "jealous123456789/evejs-mod-autopilot-warp-zero",
-  "submittedAt": "2026-12-01T06:59:34.977Z",
-  "version": "1.0.3"
+  "submittedAt": "2026-12-24T01:34:47.280Z",
+  "version": "1.0.4"
 }
