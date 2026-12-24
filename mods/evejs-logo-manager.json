@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/jealous123456789/evejs-mod-evejs-logo-manager/releases/download/v1.1.1/evejs-logo-manager-1.1.1.zip"
+      "url": "https://github.com/jealous123456789/evejs-mod-evejs-logo-manager/releases/download/v1.1.2/evejs-logo-manager-1.1.2.zip"
     }
   ],
   "id": "evejs-logo-manager",
-  "publishedAt": "2026-12-01",
+  "publishedAt": "2026-12-24",
   "schemaVersion": 1,
-  "sha256": "0fcb6e46dc823e02991d694f1342eb7b5d83b472f7e55b4a0690840bf76dfc13",
-  "sizeBytes": 77315,
+  "sha256": "08c1140d893a36c278809937e6320d2a8c7abd2d8ecf660aff3e549d8f4bc8fa",
+  "sizeBytes": 83374,
   "source": "jealous123456789/evejs-mod-evejs-logo-manager",
-  "submittedAt": "2026-12-01T10:06:42.901Z",
-  "version": "1.1.1"
+  "submittedAt": "2026-12-24T01:37:51.325Z",
+  "version": "1.1.2"
 }
