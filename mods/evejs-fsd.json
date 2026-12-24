@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/exiell/evejs-mod-evejs-fsd/releases/download/v1.0.0/evejs-fsd-1.0.0.zip"
+      "url": "https://github.com/exiell/evejs-mod-evejs-fsd/releases/download/v1.0.1/evejs-fsd-1.0.1.zip"
     }
   ],
   "id": "evejs-fsd",
   "publishedAt": "2026-12-24",
   "schemaVersion": 1,
-  "sha256": "03a749375458a16f26232ff535026440404d150e53ca0b660329f606a8de9c7b",
-  "sizeBytes": 85253,
+  "sha256": "3ac63ec3eec1dfe5d4a6bcc7afee7dbbf9651675ef4da54317f5fba802d0d837",
+  "sizeBytes": 101570,
   "source": "exiell/evejs-mod-evejs-fsd",
-  "submittedAt": "2026-12-24T10:41:21.688Z",
-  "version": "1.0.0"
+  "submittedAt": "2026-12-24T13:50:23.884Z",
+  "version": "1.0.1"
 }
