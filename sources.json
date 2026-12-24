@@ -128,6 +128,7 @@
     "ewinted/evejs-mod-evejs-gecko-mutation",
     "ewinted/evejs-mod-evejs-mutation-multiplier",
     "ewinted/evejs-mod-evejs-ore-volume-multiplier",
-    "Jason9269/evejs-mod-carrier-lightweight-warships"
+    "Jason9269/evejs-mod-carrier-lightweight-warships",
+    "exiell/evejs-mod-evejs-fsd"
   ]
 }
