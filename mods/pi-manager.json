@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/jealous123456789/evejs-mod-pi-manager/releases/download/v1.2.4/pi-manager-1.2.4.zip"
+      "url": "https://github.com/jealous123456789/evejs-mod-pi-manager/releases/download/v1.2.5/pi-manager-1.2.5.zip"
     }
   ],
   "id": "pi-manager",
-  "publishedAt": "2026-12-01",
+  "publishedAt": "2026-12-24",
   "schemaVersion": 1,
-  "sha256": "fbce42bc2b4444d3237106ab1f7f02b288aaa327af6b769e81f373a35a2b7a2f",
-  "sizeBytes": 559956,
+  "sha256": "cab00753d85e34d3c69c1e82fc5c2109cfe8a32d0cd52e6373e59d678c97150c",
+  "sizeBytes": 562604,
   "source": "jealous123456789/evejs-mod-pi-manager",
-  "submittedAt": "2026-12-01T06:57:03.898Z",
-  "version": "1.2.4"
+  "submittedAt": "2026-12-24T01:36:19.899Z",
+  "version": "1.2.5"
 }
