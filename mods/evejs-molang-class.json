@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-molang-class/releases/download/v1.0.31/evejs-molang-class-1.0.31.zip"
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-molang-class/releases/download/v1.0.34/evejs-molang-class-1.0.34.zip"
     }
   ],
   "id": "evejs-molang-class",
-  "publishedAt": "2026-12-23",
+  "publishedAt": "2026-12-25",
   "schemaVersion": 1,
-  "sha256": "15b797f89086543ca31188a0f70aec16d32c47adb6730e43e36ed1a25a7d2e42",
-  "sizeBytes": 313828,
+  "sha256": "aeeb9fc81d404662234fbdbd715bfd7d49d96bb41c79d68ec55e6c162b88f4a2",
+  "sizeBytes": 65702,
   "source": "moyuxitypebigFatfish/evejs-mod-evejs-molang-class",
-  "submittedAt": "2026-12-23T21:19:07.200Z",
-  "version": "1.0.31"
+  "submittedAt": "2026-12-25T09:06:02.883Z",
+  "version": "1.0.34"
 }
