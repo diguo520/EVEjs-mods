@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/xxxuan42/evejs-mod-evejs-moonscan-all/releases/download/v1.2.0/evejs-moonscan-all-1.2.0.zip"
+      "url": "https://github.com/xxxuan42/evejs-mod-evejs-moonscan-all/releases/download/v1.3.0/evejs-moonscan-all-1.3.0.zip"
     }
   ],
   "id": "evejs-moonscan-all",
-  "publishedAt": "2026-12-01",
+  "publishedAt": "2026-12-25",
   "schemaVersion": 1,
-  "sha256": "28e97444c95bf0dfaa05984395f92ecb5555377d4a993f86c3bdf74fb49f45b1",
-  "sizeBytes": 17424,
+  "sha256": "53ab2dd2def6d1d03151de17290e2ff1fbf12f9c37e68a1d2fa7d1907937d905",
+  "sizeBytes": 17657,
   "source": "xxxuan42/evejs-mod-evejs-moonscan-all",
-  "submittedAt": "2026-12-01T13:47:22.625Z",
-  "version": "1.2.0"
+  "submittedAt": "2026-12-25T09:44:16.736Z",
+  "version": "1.3.0"
 }
