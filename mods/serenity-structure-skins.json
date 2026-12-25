@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/xxxuan42/evejs-mod-serenity-structure-skins/releases/download/v1.1.1/serenity-structure-skins-1.1.1.zip"
+      "url": "https://github.com/xxxuan42/evejs-mod-serenity-structure-skins/releases/download/v1.1.2/serenity-structure-skins-1.1.2.zip"
     }
   ],
   "id": "serenity-structure-skins",
-  "publishedAt": "2026-12-01",
+  "publishedAt": "2026-12-25",
   "schemaVersion": 1,
-  "sha256": "237491c3703c857e3704fe3a72d0abf6b0ba7988a5be7975465a68d9f969af82",
-  "sizeBytes": 78944,
+  "sha256": "9e138518d86e7db46d336b354842bf299d14a1fa1b170da2c10d1e24ff4a509e",
+  "sizeBytes": 80085,
   "source": "xxxuan42/evejs-mod-serenity-structure-skins",
-  "submittedAt": "2026-12-01T14:10:26.591Z",
-  "version": "1.1.1"
+  "submittedAt": "2026-12-25T09:48:51.357Z",
+  "version": "1.1.2"
 }
