@@ -1,0 +1,24 @@
+{
+  "author": {
+    "id": "au-mwxs4qg1v75i",
+    "keyId": "8596438f3c87",
+    "name": "神秘大肥鱼"
+  },
+  "displayName": "服务端多线程调优",
+  "downloadParts": null,
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-threading-tune/releases/download/v1.1.11/evejs-threading-tune-1.1.11.zip"
+    }
+  ],
+  "id": "evejs-threading-tune",
+  "publishedAt": "2026-12-25",
+  "schemaVersion": 1,
+  "sha256": "e137be84e29736d1578a6be3c9a447f523c5e64226d967b00911c595d6b442c6",
+  "sizeBytes": 51206,
+  "source": "moyuxitypebigFatfish/evejs-mod-evejs-threading-tune",
+  "submittedAt": "2026-12-25T09:15:00.293Z",
+  "version": "1.1.11"
+}
