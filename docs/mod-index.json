@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-25T09:06:13.443Z",
+  "publishedAt": "2026-12-25T09:10:47.196Z",
   "mods": [
     {
       "author": {
@@ -1440,7 +1440,7 @@
       ],
       "version": "1.0.23",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-wanxiang-class",
-      "downloads": 256,
+      "downloads": 257,
       "cdnHits": 0
     },
     {
@@ -2826,7 +2826,7 @@
       "tags": [],
       "version": "1.1.1",
       "source": "huihuangdi/evejs-mod-fsd-hub",
-      "downloads": 215,
+      "downloads": 216,
       "cdnHits": 0
     },
     {
@@ -6364,7 +6364,7 @@
         "name": "神秘大肥鱼"
       },
       "category": "玩法",
-      "changelog": "修复加成问题",
+      "changelog": "适配了1223版本",
       "conflicts": [],
       "delisted": false,
       "description": "在单机服里新增一艘米玛塔尔掠夺舰「魔狼级」（typeID 990001，克隆自恶狼级），与原版恶狼级并存。升级时自动把旧 91901/92100 的魔狼级物品迁到 990001；服务端启动时内存注入 itemTypes/shipTypes/typeDogma/shipDogmaAttributes；首次启动自动调用 tools/patch-client.js 给客户端打补丁（客户端需未运行），之后按 client-patched.json 跳过；客户端补丁写 types/typedogma/dogmaeffects/typelist/本地化/infobubbles/涂装，可 --restore 一键还原。",
@@ -6373,29 +6373,31 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-molang-class/releases/download/v1.0.31/evejs-molang-class-1.0.31.zip"
+          "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-molang-class/releases/download/v1.0.34/evejs-molang-class-1.0.34.zip"
         }
       ],
       "evejsVersions": [
         "261125.3",
-        "261126.2"
+        "261126.2",
+        "261223.2",
+        "261223.x"
       ],
       "featured": false,
       "highlights": [],
       "history": [],
       "id": "evejs-molang-class",
-      "publishedAt": "2026-12-23",
+      "publishedAt": "2026-12-25",
       "readme": [
         "新增一艘**米玛塔尔掠夺舰「魔狼级」**，与原来的恶狼级并存。typeID `990001`（旧版 `91901` / `92100` 已迁移），克隆自恶狼级 `28665`。"
       ],
       "repo": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-molang-class",
       "requiresRestart": true,
-      "sha256": "15b797f89086543ca31188a0f70aec16d32c47adb6730e43e36ed1a25a7d2e42",
+      "sha256": "aeeb9fc81d404662234fbdbd715bfd7d49d96bb41c79d68ec55e6c162b88f4a2",
       "shots": [
         "shots/01-机库双船.png",
         "shots/02-特性.jpg"
       ],
-      "sizeBytes": 313828,
+      "sizeBytes": 65702,
       "tags": [
         "舰船",
         "掠夺舰",
@@ -6403,7 +6405,7 @@
         "新船",
         "魔狼级"
       ],
-      "version": "1.0.31",
+      "version": "1.0.34",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-molang-class",
       "downloads": 496,
       "cdnHits": 0
@@ -6412,7 +6414,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "kVP0M6pjdn7wJ59ic+IASauMKy+oCtshbu0VddjhK5jVCLdXznKreloH7QWS8LfXLbKX9dOzXcVn+mPJMNtZCw==",
-    "signedAt": "2026-12-25T09:06:13.449Z"
+    "sig": "2tPhxagQ6Qq8J0Zi0fmxNafw3w/DDLw6mv+M8uffGNWsdQvG8zwAK9xoEUdGq2zkahOiHDO/QZrxoQ87TsyICQ==",
+    "signedAt": "2026-12-25T09:10:47.203Z"
   }
 }
