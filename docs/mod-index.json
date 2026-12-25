@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-25T09:14:38.240Z",
+  "publishedAt": "2026-12-25T09:18:56.884Z",
   "mods": [
     {
       "author": {
@@ -977,7 +977,6 @@
       ],
       "version": "2.0.1",
       "source": "shilei8206/evejs-mod-evejs-npc-fleet-summon",
-      "downloads": 141,
       "cdnHits": 0
     },
     {
@@ -1991,7 +1990,6 @@
       ],
       "version": "1.0.0",
       "source": "HotshotGOGOGO/evejs-mod-corp-ai-control",
-      "downloads": 114,
       "cdnHits": 0
     },
     {
@@ -2582,7 +2580,6 @@
       ],
       "version": "1.0.1",
       "source": "ewinted/evejs-mod-evejs-gecko-mutation",
-      "downloads": 41,
       "cdnHits": 0
     },
     {
@@ -2628,7 +2625,6 @@
       ],
       "version": "1.0.1",
       "source": "exiell/evejs-mod-evejs-fsd",
-      "downloads": 35,
       "cdnHits": 0
     },
     {
@@ -2776,7 +2772,6 @@
       ],
       "version": "1.0.6",
       "source": "xuejiurong-art/evejs-mod-aura-ai",
-      "downloads": 58,
       "cdnHits": 0
     },
     {
@@ -3190,7 +3185,6 @@
       ],
       "version": "1.0.58",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-bahamut-titan",
-      "downloads": 141,
       "cdnHits": 0
     },
     {
@@ -4474,6 +4468,53 @@
     },
     {
       "author": {
+        "id": "au-mwxs4qg1v75i",
+        "keyId": "8596438f3c87",
+        "name": "神秘大肥鱼"
+      },
+      "category": "工具",
+      "changelog": "目前算是半成品吧",
+      "conflicts": [],
+      "delisted": false,
+      "description": "把 EveJS 服务端自带的工作线程池开大、把封包分流门槛降低，让编码 / 压缩 / 击杀邮件这些重活更多落到主循环之外的核心上；顺带把服务端的**堆上限**（`--max-old-space-size`）管起来。在启动器加载阶段调大服务端 marshal / killmail 工作线程池、降低封包分流门槛、管好堆上限与新生代；v1.1.7 起带运行时减负补丁（不可视建筑暂停同步、玩家船武器快照缓存、better-loot 候选池预热、击杀结算延后）；v1.1.8 起再加铁骑「算完的最终属性表」缓存 + 控制船指纹改内容签名并每 tick 只校验一次 + 快照缓存先查后建，以及可视范围内建筑内容没变就跳过重建；v1.1.9 修好 kill-defer-wreck、击杀 siteBehavior 扫描延后到 50ms ticker、module range 通知静态预过滤、停靠批量关模块合并 derived state 刷新，并补 tick/慢刷新/Activate 分段探针。数值可在 config.json 里改，重启服务端生效。 v1.1.11 起 kill-defer-wreck 与 nativeNpcWreckService 锚点同时兼容 261223.2（含 attackerEntity）与 261126.2（仅 nowMs）。",
+      "displayName": "服务端多线程调优",
+      "downloadUrls": [
+        {
+          "mirror": "github",
+          "priority": 1,
+          "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-threading-tune/releases/download/v1.1.11/evejs-threading-tune-1.1.11.zip"
+        }
+      ],
+      "evejsVersions": [
+        "261126.2",
+        "261223.2",
+        "261223.x"
+      ],
+      "featured": false,
+      "highlights": [],
+      "history": [],
+      "id": "evejs-threading-tune",
+      "publishedAt": "2026-12-25",
+      "readme": [
+        "在启动器加载阶段调大服务端 marshal / killmail 工作线程池、降低封包分流门槛、管好堆上限与新生代；v1.1.7 起带运行时减负补丁（不可视建筑暂停同步、玩家船武器快照缓存、better-loot 候选池预热、击杀结算延后）；v1.1.8 起再加铁骑「算完的最终属性表」缓存 + 控制船指纹改内容签名并每 tick 只校验一次 + 快照缓存先查后建，以及可视范围内建筑内容没变就跳过重建；v1.1.9 修好 kill-defer-wreck、击杀 siteBehavior 扫描延后到 50ms ticker、module range 通知静态预过滤、停靠批量关模块合并 derived state 刷新，并补 tick/慢刷新/Activate 分段探针。数值可在 config.json 里改，重启服务端生效。 v1.1.11 起 kill-defer-wreck 与 nativeNpcWreckService 锚点同时兼容 261223.2（含 attackerEntity）与 261126.2（仅 nowMs）。"
+      ],
+      "repo": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-threading-tune",
+      "requiresRestart": true,
+      "sha256": "e137be84e29736d1578a6be3c9a447f523c5e64226d967b00911c595d6b442c6",
+      "sizeBytes": 51206,
+      "tags": [
+        "性能",
+        "多线程",
+        "服务端",
+        "优化",
+        "卡顿"
+      ],
+      "version": "1.1.11",
+      "source": "moyuxitypebigFatfish/evejs-mod-evejs-threading-tune",
+      "cdnHits": 0
+    },
+    {
+      "author": {
         "id": "au-mxorr4v0fy6q",
         "keyId": "590cca4b8a2a",
         "name": "Aiby"
@@ -4514,7 +4555,6 @@
       ],
       "version": "1.0.4",
       "source": "xuejiurong-art/evejs-mod-server-text-zh",
-      "downloads": 358,
       "cdnHits": 0
     },
     {
@@ -4623,7 +4663,7 @@
       ],
       "version": "3.2.0",
       "source": "Jasper377/evejs-mod-evejs-racks16",
-      "downloads": 736,
+      "downloads": 737,
       "cdnHits": 0
     },
     {
@@ -4720,7 +4760,7 @@
       ],
       "version": "1.0.15",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-bastion-10s",
-      "downloads": 304,
+      "downloads": 305,
       "cdnHits": 0
     },
     {
@@ -4966,7 +5006,7 @@
       "tags": [],
       "version": "1.6.0",
       "source": "Jasper377/evejs-mod-evejs-acspecialbattleship",
-      "downloads": 776,
+      "downloads": 777,
       "cdnHits": 0
     },
     {
@@ -5014,7 +5054,6 @@
       ],
       "version": "1.0.1",
       "source": "ewinted/evejs-mod-evejs-ore-volume-multiplier",
-      "downloads": 62,
       "cdnHits": 0
     },
     {
@@ -5126,7 +5165,7 @@
       ],
       "version": "1.0.29",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-shenqi-class",
-      "downloads": 202,
+      "downloads": 203,
       "cdnHits": 0
     },
     {
@@ -5172,7 +5211,6 @@
       ],
       "version": "0.98.3",
       "source": "Jason9269/evejs-mod-carrier-lightweight-warships",
-      "downloads": 419,
       "cdnHits": 0
     },
     {
@@ -5222,7 +5260,6 @@
       ],
       "version": "1.0.1",
       "source": "ewinted/evejs-mod-evejs-mutation-multiplier",
-      "downloads": 67,
       "cdnHits": 0
     },
     {
@@ -6414,7 +6451,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "SP4NCOODNw77r/+k4RrXEp50Lj5cIUE2khYPeRyRrhA06KGpdXAp9zLNRMm1afM9RavTqXsyS6qBXKuRvnt4AQ==",
-    "signedAt": "2026-12-25T09:14:38.246Z"
+    "sig": "J+yRS/Ok56UEzjE2Cl10oUI6JNUD3cHMMyZ5TfRiwp4LkfqSqJQHCGR1xNGx7tlThy7GBTmLMiB3dBLjE8K5Dg==",
+    "signedAt": "2026-12-25T09:18:56.891Z"
   }
 }
