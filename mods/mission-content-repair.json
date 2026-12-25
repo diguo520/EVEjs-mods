@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.4.11/mission-content-repair-1.4.11.zip"
+      "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.4.12/mission-content-repair-1.4.12.zip"
     }
   ],
   "id": "mission-content-repair",
-  "publishedAt": "2026-12-21",
+  "publishedAt": "2026-12-25",
   "schemaVersion": 1,
-  "sha256": "4ba633f17bd7d5a720dd7b2716e6fb761a33ff0ef6e105910cc6667ddbe60ad1",
-  "sizeBytes": 22796321,
+  "sha256": "39e7dcb8aef7ec9a0d832994d284d334cff85bef8bae4a1b5ccc8d1bf404abd3",
+  "sizeBytes": 22168108,
   "source": "jealous123456789/evejs-mod-mission-content-repair",
-  "submittedAt": "2026-12-21T08:21:15.982Z",
-  "version": "1.4.11"
+  "submittedAt": "2026-12-25T10:10:27.050Z",
+  "version": "1.4.12"
 }
