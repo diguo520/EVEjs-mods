@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-25T09:10:47.196Z",
+  "publishedAt": "2026-12-25T09:14:38.240Z",
   "mods": [
     {
       "author": {
@@ -373,7 +373,7 @@
       ],
       "version": "1.1.14",
       "source": "diguo520/evejs-mod-evejs-autolockfire",
-      "downloads": 2945,
+      "downloads": 2946,
       "cdnHits": 0
     },
     {
@@ -617,7 +617,7 @@
       "tags": [],
       "version": "0.1.6",
       "source": "MateralCMX/evejs-mod-gm-menu-localization",
-      "downloads": 1235,
+      "downloads": 1236,
       "cdnHits": 6
     },
     {
@@ -2200,7 +2200,7 @@
       ],
       "version": "1.2.35",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class",
-      "downloads": 173,
+      "downloads": 174,
       "cdnHits": 0
     },
     {
@@ -2728,7 +2728,7 @@
       ],
       "version": "2.4.14",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory",
-      "downloads": 965,
+      "downloads": 966,
       "cdnHits": 0
     },
     {
@@ -6414,7 +6414,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "2tPhxagQ6Qq8J0Zi0fmxNafw3w/DDLw6mv+M8uffGNWsdQvG8zwAK9xoEUdGq2zkahOiHDO/QZrxoQ87TsyICQ==",
-    "signedAt": "2026-12-25T09:10:47.203Z"
+    "sig": "SP4NCOODNw77r/+k4RrXEp50Lj5cIUE2khYPeRyRrhA06KGpdXAp9zLNRMm1afM9RavTqXsyS6qBXKuRvnt4AQ==",
+    "signedAt": "2026-12-25T09:14:38.246Z"
   }
 }
