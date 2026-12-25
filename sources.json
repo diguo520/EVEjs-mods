@@ -129,6 +129,7 @@
     "ewinted/evejs-mod-evejs-mutation-multiplier",
     "ewinted/evejs-mod-evejs-ore-volume-multiplier",
     "Jason9269/evejs-mod-carrier-lightweight-warships",
-    "exiell/evejs-mod-evejs-fsd"
+    "exiell/evejs-mod-evejs-fsd",
+    "moyuxitypebigFatfish/evejs-mod-evejs-threading-tune"
   ]
 }
