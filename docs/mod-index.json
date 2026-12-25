@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-25T10:14:32.813Z",
+  "publishedAt": "2026-12-25T10:18:56.752Z",
   "mods": [
     {
       "author": {
@@ -373,7 +373,7 @@
       ],
       "version": "1.1.14",
       "source": "diguo520/evejs-mod-evejs-autolockfire",
-      "downloads": 2946,
+      "downloads": 2947,
       "cdnHits": 0
     },
     {
@@ -617,7 +617,7 @@
       "tags": [],
       "version": "0.1.6",
       "source": "MateralCMX/evejs-mod-gm-menu-localization",
-      "downloads": 1236,
+      "downloads": 1237,
       "cdnHits": 6
     },
     {
@@ -6465,7 +6465,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "jvCwDRHNaE/uHG9sfZhE8LG/Gu0v1LShuv1qbNtMRwiayDqPuxrx2xSjWzLxnHieC6bPKwU1T16Kx2d9GZyBCg==",
-    "signedAt": "2026-12-25T10:14:32.823Z"
+    "sig": "ibItT8lJREqZcbI3fd2ZtYhd+Uieh+rCHQFZzomMfo6NKhpB3vZYv8qjfK7ejQBMOxAN3jYifcEPxIV78tfTBA==",
+    "signedAt": "2026-12-25T10:18:56.758Z"
   }
 }
