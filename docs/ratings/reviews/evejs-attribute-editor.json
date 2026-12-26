@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": 1798291520343,
+  "modId": "evejs-attribute-editor",
+  "reviews": [],
+  "stars": {
+    "count": 1,
+    "keys": [
+      "f509bf4598f4"
+    ]
+  },
+  "signature": {
+    "alg": "ed25519",
+    "keyId": "evejs-ratings-2026-10-01",
+    "sig": "XpbdW4jP2wiUpzo264jUKAzBm18+bU1iDONIVtdKGn26xO89H3penffnafZF+7Wr55JT61mOLgu6yJJGCZzcAQ=="
+  }
+}
