@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-26T13:15:44.602Z",
+  "publishedAt": "2026-12-26T13:19:23.521Z",
   "mods": [
     {
       "author": {
@@ -1261,7 +1261,7 @@
       "tags": [],
       "version": "0.1.7",
       "source": "MateralCMX/evejs-mod-npc-loot-rules",
-      "downloads": 566,
+      "downloads": 567,
       "cdnHits": 0
     },
     {
@@ -6465,7 +6465,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "bBFP6WzVeLtyZxVZNGRS1BomDgM1GYunpKhwdaN7F8YUJfaSAv3M0NsriwnBe51vivbPHcUDm9LytZoW75BTCQ==",
-    "signedAt": "2026-12-26T13:15:44.609Z"
+    "sig": "HtEVGbQZYW5pk9ews+QR1oy66gzXrOJ6Y5r68kHAhQo9VYJgSHFGFelerQC1Q2VbNYhKSrH7kuFmzDA9HDheAQ==",
+    "signedAt": "2026-12-26T13:19:23.528Z"
   }
 }
