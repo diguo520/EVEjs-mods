@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/xxxuan42/evejs-mod-evejs-courier-ai/releases/download/v1.4.0/evejs-courier-ai-1.4.0.zip"
+      "url": "https://github.com/xxxuan42/evejs-mod-evejs-courier-ai/releases/download/v1.5.0/evejs-courier-ai-1.5.0.zip"
     }
   ],
   "id": "evejs-courier-ai",
-  "publishedAt": "2026-12-01",
+  "publishedAt": "2026-12-25",
   "schemaVersion": 1,
-  "sha256": "61b07df602b559d12bd0de67d0a1499d1d01d84ce3fef26fcf4f56db7a9460c6",
-  "sizeBytes": 44492,
+  "sha256": "1a239d2c90371d6bb8462c2e2732e2cb66b3e5426387a192b0d201acf847ec35",
+  "sizeBytes": 44740,
   "source": "xxxuan42/evejs-mod-evejs-courier-ai",
-  "submittedAt": "2026-12-01T13:39:11.690Z",
-  "version": "1.4.0"
+  "submittedAt": "2026-12-25T09:36:44.052Z",
+  "version": "1.5.0"
 }
