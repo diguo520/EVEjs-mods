@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-26T12:07:25.864Z",
+  "publishedAt": "2026-12-26T13:15:44.602Z",
   "mods": [
     {
       "author": {
@@ -222,7 +222,7 @@
       "tags": [],
       "version": "1.1.0",
       "source": "rzwm/evejs-mod-evejs-beijing-time",
-      "downloads": 609,
+      "downloads": 610,
       "cdnHits": 0
     },
     {
@@ -281,7 +281,7 @@
       "tags": [],
       "version": "0.18.5",
       "source": "MateralCMX/evejs-mod-bug-fixes",
-      "downloads": 1423,
+      "downloads": 1424,
       "cdnHits": 0
     },
     {
@@ -373,7 +373,7 @@
       ],
       "version": "1.1.14",
       "source": "diguo520/evejs-mod-evejs-autolockfire",
-      "downloads": 3004,
+      "downloads": 3007,
       "cdnHits": 0
     },
     {
@@ -617,7 +617,7 @@
       "tags": [],
       "version": "0.1.6",
       "source": "MateralCMX/evejs-mod-gm-menu-localization",
-      "downloads": 1241,
+      "downloads": 1242,
       "cdnHits": 6
     },
     {
@@ -841,7 +841,7 @@
       ],
       "version": "1.1.2",
       "source": "fengkuangtm/evejs-mod-evejs-faction-sim-fork",
-      "downloads": 1314,
+      "downloads": 1315,
       "cdnHits": 0
     },
     {
@@ -977,7 +977,7 @@
       ],
       "version": "2.0.1",
       "source": "shilei8206/evejs-mod-evejs-npc-fleet-summon",
-      "downloads": 156,
+      "downloads": 157,
       "cdnHits": 0
     },
     {
@@ -1440,7 +1440,7 @@
       ],
       "version": "1.0.23",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-wanxiang-class",
-      "downloads": 298,
+      "downloads": 300,
       "cdnHits": 0
     },
     {
@@ -1630,7 +1630,7 @@
       ],
       "version": "1.7.4",
       "source": "xxxuan42/evejs-mod-evejs-skyhook-reagent-boost",
-      "downloads": 1215,
+      "downloads": 1216,
       "cdnHits": 0
     },
     {
@@ -1754,7 +1754,7 @@
       ],
       "version": "1.4.12",
       "source": "jealous123456789/evejs-mod-mission-content-repair",
-      "downloads": 6420,
+      "downloads": 6441,
       "cdnHits": 6
     },
     {
@@ -2202,7 +2202,7 @@
       ],
       "version": "1.2.35",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class",
-      "downloads": 213,
+      "downloads": 214,
       "cdnHits": 0
     },
     {
@@ -2439,7 +2439,7 @@
       ],
       "version": "1.1.12",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-jita-xl-deploy",
-      "downloads": 268,
+      "downloads": 269,
       "cdnHits": 0
     },
     {
@@ -2630,7 +2630,7 @@
       ],
       "version": "1.0.1",
       "source": "exiell/evejs-mod-evejs-fsd",
-      "downloads": 52,
+      "downloads": 56,
       "cdnHits": 0
     },
     {
@@ -2730,7 +2730,7 @@
       ],
       "version": "2.4.14",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory",
-      "downloads": 1055,
+      "downloads": 1060,
       "cdnHits": 0
     },
     {
@@ -2828,7 +2828,7 @@
       "tags": [],
       "version": "1.1.1",
       "source": "huihuangdi/evejs-mod-fsd-hub",
-      "downloads": 232,
+      "downloads": 235,
       "cdnHits": 0
     },
     {
@@ -2924,7 +2924,7 @@
       ],
       "version": "1.8.0",
       "source": "xxxuan42/evejs-mod-evejs-missile-retarget",
-      "downloads": 538,
+      "downloads": 539,
       "cdnHits": 0
     },
     {
@@ -3192,7 +3192,7 @@
       ],
       "version": "1.0.58",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-bahamut-titan",
-      "downloads": 203,
+      "downloads": 204,
       "cdnHits": 0
     },
     {
@@ -3577,7 +3577,7 @@
       ],
       "version": "1.0.2",
       "source": "jealous123456789/evejs-mod-overview-display-fix",
-      "downloads": 1096,
+      "downloads": 1097,
       "cdnHits": 0
     },
     {
@@ -3821,7 +3821,7 @@
       ],
       "version": "1.3.5",
       "source": "xxxuan42/evejs-mod-evejs-auto-mining-compression",
-      "downloads": 1017,
+      "downloads": 1018,
       "cdnHits": 12
     },
     {
@@ -4365,7 +4365,7 @@
       ],
       "version": "1.1.16",
       "source": "jealous123456789/evejs-mod-better-loot",
-      "downloads": 2237,
+      "downloads": 2247,
       "cdnHits": 6
     },
     {
@@ -4520,7 +4520,7 @@
       ],
       "version": "1.1.11",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-threading-tune",
-      "downloads": 22,
+      "downloads": 24,
       "cdnHits": 0
     },
     {
@@ -4771,7 +4771,7 @@
       ],
       "version": "1.0.15",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-bastion-10s",
-      "downloads": 326,
+      "downloads": 327,
       "cdnHits": 0
     },
     {
@@ -4824,7 +4824,7 @@
       "tags": [],
       "version": "1.8.10",
       "source": "Mimataer/evejs-mod-evejs-xin-shi-li-chuan",
-      "downloads": 610,
+      "downloads": 611,
       "cdnHits": 0
     },
     {
@@ -4977,7 +4977,7 @@
       ],
       "version": "1.8.3",
       "source": "xxxuan42/evejs-mod-evejs-mobile-tractor-enhancement",
-      "downloads": 524,
+      "downloads": 526,
       "cdnHits": 0
     },
     {
@@ -5017,7 +5017,7 @@
       "tags": [],
       "version": "1.6.0",
       "source": "Jasper377/evejs-mod-evejs-acspecialbattleship",
-      "downloads": 781,
+      "downloads": 782,
       "cdnHits": 0
     },
     {
@@ -5177,7 +5177,7 @@
       ],
       "version": "1.0.29",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-shenqi-class",
-      "downloads": 230,
+      "downloads": 231,
       "cdnHits": 0
     },
     {
@@ -5223,7 +5223,7 @@
       ],
       "version": "0.98.3",
       "source": "Jason9269/evejs-mod-carrier-lightweight-warships",
-      "downloads": 521,
+      "downloads": 528,
       "cdnHits": 0
     },
     {
@@ -5447,7 +5447,7 @@
       ],
       "version": "1.1.2",
       "source": "jealous123456789/evejs-mod-evejs-logo-manager",
-      "downloads": 434,
+      "downloads": 435,
       "cdnHits": 0
     },
     {
@@ -5745,7 +5745,7 @@
         "name": "廻"
       },
       "category": "玩法",
-      "changelog": "改进影印铁骑导弹武器的视觉效果，不产生额外导弹实体，对性能影响极小。修改影印铁骑立体炸弹的作用范围和视觉效果，由以中队首舰为圆心产生面板伤害x编队规模的爆炸改为中队中全舰均以自身为圆心产生一次爆炸，扩大多模组编队的炸弹覆盖面但伤害不再简单叠加",
+      "changelog": "已适配evejs1226.2版本。增加了一键清理太空中的影印实体及衍生子无人机的选项，用于丢失铁骑或出现bug时进行紧急自救",
       "conflicts": [],
       "delisted": false,
       "description": "把自己装配好的舰船制作成可操控的铁骑中队，用铁骑 HUD 指挥。影印会记录源舰装配，不消耗源舰。支持三组控制、环绕作战、矿船采矿、配套无人机和遥修。首次启动自动安装客户端增量，请先关闭游戏。",
@@ -5754,28 +5754,26 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/wbllm99199/evejs-mod-ship-fighter-conversion/releases/download/v0.2.13/ship-fighter-conversion-0.2.13.zip"
+          "url": "https://github.com/wbllm99199/evejs-mod-ship-fighter-conversion/releases/download/v0.2.14/ship-fighter-conversion-0.2.14.zip"
         }
       ],
       "evejsVersions": [
-        "261130.2"
+        "261223.2"
       ],
       "featured": false,
       "highlights": [],
       "history": [],
       "id": "ship-fighter-conversion",
-      "publishedAt": "2026-12-20",
+      "publishedAt": "2026-12-26",
       "readme": [
-        "**立体炸弹**　同一轮里，首舰和每艘存活的僚舰都会从自己的位置放出爆炸波。敌舰只靠近一艘僚舰时，只受那一艘的伤害。进入多艘舰的重叠范围时，伤害会叠加。整队共用一份爆炸音效。搭配铁骑自动战斗 2.8.0，敌人靠近僚舰也可触发感应。",
-        "自动安装失败时，请退出游戏并停止主服务，在 mods/ship-fighter-conversion 目录双击 Install-Client.cmd，选择含 tq 和 ResFiles 的客户端目录。也可把客户端文件夹拖到脚本上。提示成功后重启主服务，再登录游戏。需要支持 node:sqlite 的 Node.js，推荐 22.13 或更新的 LTS 版本。",
-        "启用模组后，完全退出客户端并重启主服务，首次启动会自动安装客户端增量。等待主服务启动完成，再打开游戏。右键已装配的源舰创建影印模板，把生成的中队装入发射管中使用。",
-        "【0.2.8 更新】",
+        "**立体炸弹**　同一轮里，首舰和每艘存活的僚舰都会从自己的位置放出爆炸波。敌舰只靠近一艘僚舰时，只受那一艘的伤害。进入多艘舰的重叠范围时，伤害会叠加。整队共用一份爆炸音效。搭配铁骑自动战斗 2.8.1，敌人靠近僚舰也可触发感应。",
         "• 信号半径可独立选择 0.1、0.25、0.5、0.75、1、1.5、2、5、10 倍，默认 1 倍。按单舰装配后的信号半径计算，最低 1 米。不会改变模型、碰撞体积或 HP。旧模板默认保留原值。",
         "• 减小信号半径可降低部分来袭武器的命中率或实际伤害。放大半径有助于敌人命中，但不会使已打满的导弹继续增伤。",
         "• 创建或更新模板时，可分别设置三层 HP、武器伤害、无人机伤害。每项可选 100%、75%、50%、25%、10%。默认 100%，旧模板无需重建。护盾回满时间不变，每秒自然回复量随护盾容量变化。电容按正常装配计算。抗性、主动修量、装备耗电、射速和射程保持原有算法。",
         "• 影印采矿装备和采矿无人机自动压矿入舱，无需压缩设施。按压缩品体积判断空间，开采量和账本按原矿计算。无有效压缩品、任务专用结算和 AIR 矿保留原流程。普通母舰采矿不受此项影响。",
         "• 联用 evejs-auto-mining-compression 1.3.5 时，影印采矿无人机可由该模组在母舰已锁定的同类矿石间分配。工坊仍负责周期、交付和召回。请保持主目标锁定，主矿耗尽后重新下令。外部接口不可用时跟随指定矿石。",
-        "• 先加载突击航母，再加载工坊。共享表变更时会检查工坊条目，补齐缺项。遇到冲突会停止安装。还原只撤销工坊仍独占的索引变更，不会从他人合并后的表中强删记录。",
+        "自动安装失败时，请退出游戏并停止主服务，在 mods/ship-fighter-conversion 目录双击 Install-Client.cmd，选择含 tq 和 ResFiles 的客户端目录。也可把客户端文件夹拖到脚本上。提示成功后重启主服务，再登录游戏。需要支持 node:sqlite 的 Node.js，推荐 22.13 或更新的 LTS 版本。",
+        "启用模组后，完全退出客户端并重启主服务，首次启动会自动安装客户端增量。等待主服务启动完成，再打开游戏。右键已装配的源舰创建影印模板，把生成的中队装入发射管中使用。",
         "【特性简介】",
         "支持护卫舰、驱逐舰、巡洋舰、战列巡洋舰、战列舰，以及受支持分类中的势力、T2/T3、特别版舰船和巨像。新增普通、势力、特别版和枪骑兵无畏舰。可选轻型或重型，满编可选 1、3、6、9、12 艘。大型舰船模型保持原尺寸。",
         "• 保留装配、兼容弹药与脚本，并使用相应舰体和装备加成。T3 子系统和模式按创建模板时的状态记录。",
@@ -5818,15 +5816,15 @@
       ],
       "repo": "https://github.com/wbllm99199/evejs-mod-ship-fighter-conversion",
       "requiresRestart": true,
-      "sha256": "20d81672e52a149818e30cc5adb666b1efcdeef3a71c71183db8d6bc94e79d6e",
-      "sizeBytes": 115622,
+      "sha256": "f7e5b4375df9841106a0ef38728cd394dac2d497165a667dc97d953e14fe4853",
+      "sizeBytes": 121348,
       "tags": [
         "铁骑",
         "DIY",
         "装配",
         "自定义"
       ],
-      "version": "0.2.13",
+      "version": "0.2.14",
       "source": "wbllm99199/evejs-mod-ship-fighter-conversion",
       "downloads": 264,
       "cdnHits": 0
@@ -5976,7 +5974,7 @@
       ],
       "version": "1.0.29",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-lanjing-class",
-      "downloads": 429,
+      "downloads": 430,
       "cdnHits": 0
     },
     {
@@ -6212,7 +6210,7 @@
       ],
       "version": "1.24.0",
       "source": "xxxuan42/evejs-mod-evejs-jumpdrive-to-star",
-      "downloads": 972,
+      "downloads": 973,
       "cdnHits": 6
     },
     {
@@ -6258,7 +6256,7 @@
       ],
       "version": "1.3.9",
       "source": "Mimataer/evejs-mod-evejs-yuan-zheng",
-      "downloads": 1234,
+      "downloads": 1237,
       "cdnHits": 0
     },
     {
@@ -6353,7 +6351,7 @@
       ],
       "version": "1.0.5",
       "source": "lxm970112-hub/evejs-mod-evejs-tie-qi-hu-hang",
-      "downloads": 454,
+      "downloads": 455,
       "cdnHits": 0
     },
     {
@@ -6363,7 +6361,7 @@
         "name": "廻"
       },
       "category": "玩法",
-      "changelog": "1.加入了对突击航母mod中的轻量化战舰的适配，没有为该mod中部分有友军伤害的武器提供自动策略，这些武器仍然需要由玩家手动操作。且轻量化战舰目前无法受到遥修效果，因此装备了遥修的铁骑不会将轻量化战舰列入遥修对象。\n2.修复因会战装备自动策略改版而产生的拓展返回问题。为影印掠夺舰的堡垒装备应用了与会战装备相同的自动策略，提高掠夺舰静止蹲坑的倾向。工业核心策略无改动。\n3.炸弹感应功能适配新版影印工坊的立体炸弹作用方式，敌人接近中队中的无实体僚舰时也会触发感应，确保爆炸有效覆盖。",
+      "changelog": "已适配evejs1223.2版本",
       "conflicts": [],
       "delisted": false,
       "description": "放飞铁骑后，点击 HUD 即可自动索敌、分火和返航。受损中队会撤回，由健康中队接替。支持原版铁骑、突击航母的轻量化战舰和影印铁骑。影印掠夺舰与无畏舰能就地驻守，用长枪扫射敌群或用立体炸弹清理近身小船。",
@@ -6372,22 +6370,24 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/wbllm99199/evejs-mod-fighter-auto-engage/releases/download/v2.8.0/fighter-auto-engage-2.8.0.zip"
+          "url": "https://github.com/wbllm99199/evejs-mod-fighter-auto-engage/releases/download/v2.8.1/fighter-auto-engage-2.8.1.zip"
         }
       ],
       "evejsVersions": [
-        "261130.2"
+        "261223.2"
       ],
       "featured": false,
       "highlights": [],
       "history": [],
       "id": "fighter-auto-engage",
-      "publishedAt": "2026-12-20",
+      "publishedAt": "2026-12-26",
       "readme": [
         "**想把注意力放在母舰上？** 放飞后点一下「铁骑 手动」即可。没有任务时，铁骑会回到母舰身边环绕。母舰开始跃迁时，中队会优先尝试加速回管。微型跳跃不会触发全队召回。",
         "**担心损失中队？** 默认在装甲低于 40% 或结构低于 60% 时撤退。健康替补会从原管出击，优先匹配同型同装配。没有替补时，你也可以让受损中队带伤出击。点「设置」可单独调整两条撤退线。",
         "**原版铁骑可以独立使用。** 手动开关微曲或加力不会打断交战。想集中火力时，可以给指定中队下令，其他队继续作战。关闭自动后，当前行动和装备状态保留。",
         "**突击航母与轻量化战舰**　安装对应模组后，照常放飞并点「铁骑 自动」。护卫舰、驱逐舰优先清理小目标，巡洋舰和战列巡洋舰偏向大目标。中队根据技能使用炮台、导弹、推进、规避和电子战。受损后从专用挂舱挑选替补，按当前母舰的编队上限装填。",
+        "轻量化战舰可独立使用自动战斗，无需安装影印工坊。带堡垒的中队会根据射程内敌人数和目标耐久决定是否驻留，清场后解除自动堡垒。手动点击堡垒会接管该队的堡垒开关，其他技能继续自动执行。输入 `.fae bastion auto` 交还控制，`.fae bastion manual` 则接管所有轻舰和影印掠夺舰的堡垒。",
+        "本地维护版按突击航母 0.98.3 的技能数据适配。该模组清单目前只声明支持 EveJS 261130.2，需由启动器成功加载突击航母后才能使用。",
         "定点投弹可能误伤友军，留给玩家手动操作。「立体炸弹感应」仅管理影印装备。轻量化战舰不列入自动遥修目标。新增型号沿用已识别的技能即可接管，未知技能默认保留手动。",
         "**搭配舰船影印铁骑工坊，还能按装配分工。**",
         "- 无畏舰在敌群密集处开启会战。枪骑兵会预判敌人的移动方向，让编队内多束长枪覆盖敌群。附近没有敌群时，也会寻找适合射击的大型舰船。\n- 小船贴身时，「立体炸弹感应」会在安全设置允许的情况下自动点火。可在设置里关闭。\n- 掠夺舰管理堡垒，后勤队优先照顾母舰和友方舰船，干扰队尽量分配不同目标。\n- 矿队会选矿、开采并管理工业核心。搭配自动采矿压缩时，由它分配采矿无人机，工坊负责将可压缩的普通矿石送回母舰。",
@@ -6395,15 +6395,15 @@
       ],
       "repo": "https://github.com/wbllm99199/evejs-mod-fighter-auto-engage",
       "requiresRestart": true,
-      "sha256": "20778e8f279e740ec310be203e09af798e62619571e4086aee7c257ba73c5df2",
-      "sizeBytes": 70920,
+      "sha256": "2cd5c7796ade831b0a2f47451520b53b6a7476e5d9aa9e81b6b9c26312d31f75",
+      "sizeBytes": 74342,
       "tags": [
         "铁骑舰载机",
         "自动战斗",
         "采矿",
         "影印铁骑工坊"
       ],
-      "version": "2.8.0",
+      "version": "2.8.1",
       "source": "wbllm99199/evejs-mod-fighter-auto-engage",
       "downloads": 356,
       "cdnHits": 0
@@ -6458,14 +6458,14 @@
       ],
       "version": "1.0.34",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-molang-class",
-      "downloads": 522,
+      "downloads": 524,
       "cdnHits": 0
     }
   ],
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "QgF9Wvj2L0wNZTyrC8V6xuvE3rvgzl2h/xslI/jzLoqsPrPgVN6vOab/WBgmCK7107aACgoR01rQZpkFBvoqBg==",
-    "signedAt": "2026-12-26T12:07:25.874Z"
+    "sig": "bBFP6WzVeLtyZxVZNGRS1BomDgM1GYunpKhwdaN7F8YUJfaSAv3M0NsriwnBe51vivbPHcUDm9LytZoW75BTCQ==",
+    "signedAt": "2026-12-26T13:15:44.609Z"
   }
 }
