@@ -1,0 +1,24 @@
+{
+  "author": {
+    "id": "au-mxp2ja1ctg4e",
+    "keyId": "3eb009798a59",
+    "name": "SSR"
+  },
+  "displayName": "DED 9/10 远征监察官与掉落修复",
+  "downloadParts": null,
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/STSRFF/evejs-mod-evejs-ded910-expedition/releases/download/v2.0.0/evejs-ded910-expedition-2.0.0.zip"
+    }
+  ],
+  "id": "evejs-ded910-expedition",
+  "publishedAt": "2026-12-26",
+  "schemaVersion": 1,
+  "sha256": "262eac0887c153aa99141c41ce82d5d99d76ad6f05abd9039c6771e0667091b5",
+  "sizeBytes": 1747438,
+  "source": "STSRFF/evejs-mod-evejs-ded910-expedition",
+  "submittedAt": "2026-12-26T04:30:00.000Z",
+  "version": "2.0.0"
+}
