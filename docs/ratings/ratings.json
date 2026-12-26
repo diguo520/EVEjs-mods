@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1798104749657,
+  "generatedAt": 1798277231111,
   "mods": {
     "belt-respawn-cooldown": {
       "stars": 1,
@@ -325,17 +325,17 @@
       ]
     },
     "evejs-mobile-tractor-enhancement": {
-      "stars": 1,
+      "stars": 2,
       "comments": 0,
       "average": 5,
-      "count": 1,
+      "count": 2,
       "withText": 0,
       "histogram": [
         0,
         0,
         0,
         0,
-        1
+        2
       ]
     },
     "evejs-molang-class": {
@@ -818,6 +818,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "t253+iChpDyAsFlFsCgTV5ilMyPN7ioqbWSGGusJWXLB96knnOWTnc+VB+96Md4F4GYd3oV+ZVZ1JrtL1vZxDw=="
+    "sig": "uBt0zeGUSFAKg3E/ubd+MOeH+g9paNVW3+53sePFUQ6DWBJUn5wbb/VdulDPY0nnTAiKdQLw9YjjoKNpuuEqDg=="
   }
 }

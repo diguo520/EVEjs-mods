@@ -1,17 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1796425999778,
+  "generatedAt": 1798277231111,
   "modId": "evejs-mobile-tractor-enhancement",
   "reviews": [],
   "stars": {
-    "count": 1,
+    "count": 2,
     "keys": [
-      "7574e147149e"
+      "7574e147149e",
+      "dd5fb20cca20"
     ]
   },
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "eIHgMZCAVKAktnk9S9Zg+RMhu+JKb2hyo0hRDKEXDES+kvft3gci8wg9J2nbXHtnkBvdZZ1zMeNk/jfhQXzqDQ=="
+    "sig": "GfoLbVso60OJdb5Nv6pgcT3bn06kz5g6nnJUDO+tXrMGCUDErcErvhwtn+eng8Gt0PXGJK0q2UY/7KAsupXHCA=="
   }
 }
