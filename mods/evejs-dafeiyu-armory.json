@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory/releases/download/v2.4.14/evejs-dafeiyu-armory-2.4.14.zip"
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory/releases/download/v2.5.12/evejs-dafeiyu-armory-2.5.12.zip"
     }
   ],
   "id": "evejs-dafeiyu-armory",
-  "publishedAt": "2026-12-25",
+  "publishedAt": "2026-12-29",
   "schemaVersion": 1,
-  "sha256": "ee9be9eda2aa5a2c3f364dc2f8a6739f3a34863bf7bcee5276b7e4e02b7892dc",
-  "sizeBytes": 15579695,
+  "sha256": "7a5b2e6643e30f122a17f0d7024771987a53be4baa7820d415d97da8b791488d",
+  "sizeBytes": 15651299,
   "source": "moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory",
-  "submittedAt": "2026-12-25T08:58:37.658Z",
-  "version": "2.4.14"
+  "submittedAt": "2026-12-29T09:34:12.416Z",
+  "version": "2.5.12"
 }
