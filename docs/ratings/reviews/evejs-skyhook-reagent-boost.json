@@ -1,17 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1798385686554,
+  "generatedAt": 1798704049884,
   "modId": "evejs-skyhook-reagent-boost",
   "reviews": [],
   "stars": {
-    "count": 1,
+    "count": 2,
     "keys": [
-      "970032a51332"
+      "970032a51332",
+      "cbac5bf2102f"
     ]
   },
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "nLy+Q4Y7RPyVRKWtQ0I80pWO3gqj2ZpmPW4/mWaqEVnyaV4rENtnFZfHLH/P5eVw1E0geviNcqbNPfxtnKheDg=="
+    "sig": "qWNv+ZpLqIhGzmYlMj3QNZBitCSKi5jbRsd0yN67mEysBi9xUEpJVC1Qb4edl8aSYx6dCbNZ8UL5+Jg4HBq5AA=="
   }
 }

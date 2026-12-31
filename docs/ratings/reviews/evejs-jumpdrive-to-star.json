@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1796025038188,
+  "generatedAt": 1798704039599,
   "modId": "evejs-jumpdrive-to-star",
   "reviews": [
     {
@@ -34,15 +34,16 @@
     }
   ],
   "stars": {
-    "count": 2,
+    "count": 3,
     "keys": [
       "bc816da2a7bc",
-      "7574e147149e"
+      "7574e147149e",
+      "cbac5bf2102f"
     ]
   },
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "zU7+j3DIHXMTLn3gERcxr1NEpe92tLu31TBf9el5FMRpfS5pstgMqiL5cJBuUj1psXJooUcrODtntN64QzdMAQ=="
+    "sig": "ATilm2J7PzU0I2/WvA9DQB28VliA8v57PCCi0PI/DIr2jiUQJ4aSzwFvpyDToNDolMI1SwYb/sS+jPB+NjuzDw=="
   }
 }
