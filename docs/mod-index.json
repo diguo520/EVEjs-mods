@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-31T04:15:31.764Z",
+  "publishedAt": "2026-12-31T06:40:59.924Z",
   "mods": [
     {
       "author": {
@@ -281,7 +281,7 @@
       "tags": [],
       "version": "0.18.5",
       "source": "MateralCMX/evejs-mod-bug-fixes",
-      "downloads": 1456,
+      "downloads": 1457,
       "cdnHits": 2
     },
     {
@@ -373,7 +373,7 @@
       ],
       "version": "1.1.14",
       "source": "diguo520/evejs-mod-evejs-autolockfire",
-      "downloads": 3147,
+      "downloads": 3150,
       "cdnHits": 2
     },
     {
@@ -437,7 +437,7 @@
       ],
       "version": "1.0.24",
       "source": "diguo520/evejs-mod-evejs-automining",
-      "downloads": 2391,
+      "downloads": 2392,
       "cdnHits": 3212
     },
     {
@@ -568,7 +568,7 @@
       "tags": [],
       "version": "0.2.7",
       "source": "MateralCMX/evejs-mod-ship-blueprints",
-      "downloads": 610,
+      "downloads": 611,
       "cdnHits": 2
     },
     {
@@ -617,7 +617,7 @@
       "tags": [],
       "version": "0.1.6",
       "source": "MateralCMX/evejs-mod-gm-menu-localization",
-      "downloads": 1296,
+      "downloads": 1299,
       "cdnHits": 2
     },
     {
@@ -663,7 +663,7 @@
       ],
       "version": "1.1.2",
       "source": "ewinted/evejs-mod-evejs-mtu-multi-target",
-      "downloads": 348,
+      "downloads": 349,
       "cdnHits": 3
     },
     {
@@ -841,7 +841,7 @@
       ],
       "version": "1.1.2",
       "source": "fengkuangtm/evejs-mod-evejs-faction-sim-fork",
-      "downloads": 1344,
+      "downloads": 1347,
       "cdnHits": 0
     },
     {
@@ -977,7 +977,7 @@
       ],
       "version": "2.0.1",
       "source": "shilei8206/evejs-mod-evejs-npc-fleet-summon",
-      "downloads": 188,
+      "downloads": 191,
       "cdnHits": 0
     },
     {
@@ -1440,7 +1440,7 @@
       ],
       "version": "1.0.29",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-wanxiang-class",
-      "downloads": 399,
+      "downloads": 400,
       "cdnHits": 3
     },
     {
@@ -1533,7 +1533,7 @@
       ],
       "version": "1.0.12",
       "source": "diguo520/evejs-mod-evejs-cntext-fix",
-      "downloads": 2032,
+      "downloads": 2033,
       "cdnHits": 0
     },
     {
@@ -1630,7 +1630,7 @@
       ],
       "version": "1.7.6",
       "source": "xxxuan42/evejs-mod-evejs-skyhook-reagent-boost",
-      "downloads": 1343,
+      "downloads": 1344,
       "cdnHits": 2
     },
     {
@@ -1754,7 +1754,7 @@
       ],
       "version": "1.4.15",
       "source": "jealous123456789/evejs-mod-mission-content-repair",
-      "downloads": 7381,
+      "downloads": 7385,
       "cdnHits": 0
     },
     {
@@ -1804,7 +1804,7 @@
       "tags": [],
       "version": "0.1.2",
       "source": "MateralCMX/evejs-mod-mission-repair",
-      "downloads": 672,
+      "downloads": 673,
       "cdnHits": 2
     },
     {
@@ -1946,7 +1946,7 @@
       ],
       "version": "0.4.1",
       "source": "xxxuan42/evejs-mod-corp-ai",
-      "downloads": 603,
+      "downloads": 605,
       "cdnHits": 2
     },
     {
@@ -1993,7 +1993,7 @@
       ],
       "version": "1.0.0",
       "source": "HotshotGOGOGO/evejs-mod-corp-ai-control",
-      "downloads": 159,
+      "downloads": 161,
       "cdnHits": 3
     },
     {
@@ -2087,7 +2087,7 @@
       ],
       "version": "0.1.9",
       "source": "HotshotGOGOGO/evejs-mod-corp-ai-combat",
-      "downloads": 415,
+      "downloads": 418,
       "cdnHits": 0
     },
     {
@@ -2249,7 +2249,7 @@
       ],
       "version": "1.6.4",
       "source": "JUZIMandarin/evejs-mod-evejs-sleeper-drifters",
-      "downloads": 930,
+      "downloads": 931,
       "cdnHits": 2
     },
     {
@@ -2439,7 +2439,7 @@
       ],
       "version": "1.1.12",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-jita-xl-deploy",
-      "downloads": 322,
+      "downloads": 323,
       "cdnHits": 0
     },
     {
@@ -2486,7 +2486,7 @@
       ],
       "version": "1.1.2",
       "source": "xxxuan42/evejs-mod-serenity-structure-skins",
-      "downloads": 269,
+      "downloads": 271,
       "cdnHits": 3
     },
     {
@@ -2584,7 +2584,7 @@
       ],
       "version": "1.0.1",
       "source": "ewinted/evejs-mod-evejs-gecko-mutation",
-      "downloads": 64,
+      "downloads": 66,
       "cdnHits": 0
     },
     {
@@ -2630,7 +2630,7 @@
       ],
       "version": "1.0.1",
       "source": "exiell/evejs-mod-evejs-fsd",
-      "downloads": 130,
+      "downloads": 132,
       "cdnHits": 3
     },
     {
@@ -2730,7 +2730,7 @@
       ],
       "version": "2.5.12",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory",
-      "downloads": 1258,
+      "downloads": 1260,
       "cdnHits": 2
     },
     {
@@ -2740,7 +2740,7 @@
         "name": "Aiby"
       },
       "category": "工具",
-      "changelog": "1. 修复「此功能已关闭」：AI 明明正常回复，客户端却从第 2 句起弹红字\n   「抱歉，此功能已关闭」。根因是网关回包的状态标志写死，现已改为\n   AI 成功正常显示、失败才走本地兜底。\n\n2. 恢复活泼人设：奥拉重新会撒娇、接梗、用「～呀哒」语气词互动；\n   问 EVE 玩法（配装/技能/赚钱/任务路线）照给实用干货。\n\n3. 修复表情方框：游戏字库不含 emoji 字形，之前回复里的表情全显示成方框。\n   现已改为纯文字表达，并加输出过滤兜底，模型自己加表情也不会变框。",
+      "changelog": "1. 兼容 EveJS 261223.x（261223.2）新服务端。\n2. 修复连问几句就显示「此功能已关闭」：网关回包状态标志改为 AI 成功正常显示、失败才走本地兜底。\n3. 修复超时误报：对齐客户端 10 秒硬超时，默认模型换成极速非思考模型，回复更快更稳。\n4. 人设更活泼（纯文字表达，自动过滤表情符号，避免游戏字库显示方框）。\n5. 运行日志移出 MOD 目录，对话记录不随发布打包。",
       "conflicts": [],
       "delisted": false,
       "description": "把游戏内奥拉向导接入可自选的 AI 接口（OpenAI 兼容 / Gemini / DeepSeek / Ollama 本地），按角色独立配置人设与模型，失败自动降级回本地帮助。含 /ai 聊天命令与本地配置面板 127.0.0.1:26510。通过注入总线在内存中打补丁，不落盘改服务端源码；停用或卸载后重启即恢复原版。",
@@ -2749,36 +2749,37 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/xuejiurong-art/evejs-mod-aura-ai/releases/download/v1.0.6/aura-ai-1.0.6.zip"
+          "url": "https://github.com/xuejiurong-art/evejs-mod-aura-ai/releases/download/v1.0.12/aura-ai-1.0.12.zip"
         }
       ],
       "evejsVersions": [
-        "261130.x"
+        "261223.x"
       ],
       "featured": false,
       "highlights": [
+        "兼容 EveJS 261223.x（261223.2）新服务端",
         "链接: https://pan.baidu.com/s/1mFq3KYBeWkPku1XMrLI8IQ?pwd=15b6 提取码: 15b6",
         "做了单独奥拉的汉化，客户端独立补丁"
       ],
       "history": [],
       "id": "aura-ai",
-      "publishedAt": "2026-12-18",
+      "publishedAt": "2026-12-31",
       "readme": [
         "把游戏内的「奥拉向导」从写死的本地回复，改造成可接多家 AI 接口、按角色独立配置的对话机器人。"
       ],
       "repo": "https://github.com/xuejiurong-art/evejs-mod-aura-ai",
       "requiresRestart": true,
-      "sha256": "e85884c4f543ebcf8a641dac932ce710c020dcf4035eb19c3ab1ef2d5b74454a",
-      "sizeBytes": 41703,
+      "sha256": "ead24cc50a79921b0c67c16911eea239096205c4a3901b2569ac2548a07a60f3",
+      "sizeBytes": 44173,
       "tags": [
         "奥拉",
         "AI",
         "对话",
         "聊天"
       ],
-      "version": "1.0.6",
+      "version": "1.0.12",
       "source": "xuejiurong-art/evejs-mod-aura-ai",
-      "downloads": 70,
+      "downloads": 71,
       "cdnHits": 0
     },
     {
@@ -2828,7 +2829,7 @@
       "tags": [],
       "version": "1.1.1",
       "source": "huihuangdi/evejs-mod-fsd-hub",
-      "downloads": 269,
+      "downloads": 270,
       "cdnHits": 3
     },
     {
@@ -2924,7 +2925,7 @@
       ],
       "version": "1.9.0",
       "source": "xxxuan42/evejs-mod-evejs-missile-retarget",
-      "downloads": 644,
+      "downloads": 645,
       "cdnHits": 2
     },
     {
@@ -3192,7 +3193,7 @@
       ],
       "version": "1.0.60",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-bahamut-titan",
-      "downloads": 298,
+      "downloads": 299,
       "cdnHits": 0
     },
     {
@@ -3483,7 +3484,7 @@
       ],
       "version": "1.5.0",
       "source": "xxxuan42/evejs-mod-evejs-courier-ai",
-      "downloads": 761,
+      "downloads": 764,
       "cdnHits": 2
     },
     {
@@ -3821,7 +3822,7 @@
       ],
       "version": "1.3.6",
       "source": "xxxuan42/evejs-mod-evejs-auto-mining-compression",
-      "downloads": 1126,
+      "downloads": 1129,
       "cdnHits": 2
     },
     {
@@ -4365,7 +4366,7 @@
       ],
       "version": "1.1.17",
       "source": "jealous123456789/evejs-mod-better-loot",
-      "downloads": 2512,
+      "downloads": 2515,
       "cdnHits": 0
     },
     {
@@ -4426,7 +4427,7 @@
       ],
       "version": "1.0.5",
       "source": "jealous123456789/evejs-mod-industry-job-slots",
-      "downloads": 655,
+      "downloads": 658,
       "cdnHits": 2
     },
     {
@@ -4520,7 +4521,7 @@
       ],
       "version": "1.1.11",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-threading-tune",
-      "downloads": 89,
+      "downloads": 90,
       "cdnHits": 0
     },
     {
@@ -4530,42 +4531,42 @@
         "name": "Aiby"
       },
       "category": "工具",
-      "changelog": "新增 445 条精确字面量替换，翻译表从 210 文件 / 2486 条 → 268 文件 / 2930 条\n重点补齐了原先整批遗漏的：corpRegistryRuntime.js 联盟创建错误表、忠诚点转账、AIR 补给箱、专属货舱限制、舰船涂装/战术姿态、虫洞与跃迁极化、诱导信标/跳跃桥、资产安全回收、母星炮台与压缩阵列、货物寄存、钱包账目描述、技能计划、阵营战争、破解命令用法等\n命令名、参数、专有名词与 ${} 插值一律保留原样，与既有译法对齐",
+      "changelog": "1. 兼容版本对齐新服务端 261223.x（EveJS 261223.2）。\n2. 汉化条目由 3042 条扩充到 3558 条，覆盖 330 个服务端源文件：补齐新版 261223.2 新增文案，并全量补漏钱包/账本描述、通知与报错、命令回复与用法、装配拒绝提示、欢迎邮件、虫洞信息窗、星门涂装预览、/help 说明文字等。\n3. 继续修复残留英文提示，含带变量的模板句（此前未覆盖），后续扫描后玩家可见残留仅剩按英文名匹配的物品名与内部协议串（有意保留）。\n4. 重新签名发布，加载逻辑与用法不变，重启服务端生效。",
       "conflicts": [],
       "delisted": false,
-      "description": "将服务端下发的玩家可见英文提示汉化为中文，术语对齐 EVE 官方译法。覆盖停靠、星门、市场、主权、深渊、GM 命令等 273 条提示，通过注入总线在内存中替换，不落盘改服务端文件。",
+      "description": "将服务端下发的玩家可见英文提示汉化为中文，术语对齐 EVE 官方译法。覆盖停靠、星门、市场、主权、深渊、GM 命令、钱包账本、通知与帮助等 3558 条提示（330 个源文件），通过注入总线在内存中替换，不落盘改服务端文件。",
       "displayName": "服务端文本汉化",
       "downloadUrls": [
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/xuejiurong-art/evejs-mod-server-text-zh/releases/download/v1.0.4/server-text-zh-1.0.4.zip"
+          "url": "https://github.com/xuejiurong-art/evejs-mod-server-text-zh/releases/download/v1.0.5/server-text-zh-1.0.5.zip"
         }
       ],
       "evejsVersions": [
-        "261130.x"
+        "261223.x"
       ],
       "featured": false,
       "highlights": [],
       "history": [],
       "id": "server-text-zh",
-      "publishedAt": "2026-12-23",
+      "publishedAt": "2026-12-31",
       "readme": [
         "把 EvEJS 服务端下发给客户端、但仍是英文的玩家提示，汉化为简体中文。"
       ],
       "repo": "https://github.com/xuejiurong-art/evejs-mod-server-text-zh",
       "requiresRestart": true,
-      "sha256": "90c4c31f89ebdcdb06d7c6c1c0e1cd33be4b2d8135a56067834953da54cb7919",
-      "sizeBytes": 538312,
+      "sha256": "5fc7b7c0a3ce532fb60696940127a919d51337141df71bdea33b86eb1ba65fe6",
+      "sizeBytes": 564777,
       "tags": [
         "汉化",
         "中文",
         "本地化",
         "服务端文本"
       ],
-      "version": "1.0.4",
+      "version": "1.0.5",
       "source": "xuejiurong-art/evejs-mod-server-text-zh",
-      "downloads": 440,
+      "downloads": 441,
       "cdnHits": 0
     },
     {
@@ -4614,7 +4615,7 @@
       ],
       "version": "1.0.0",
       "source": "STSRFF/evejs-mod-mcr-local-overrides",
-      "downloads": 115,
+      "downloads": 116,
       "cdnHits": 6
     },
     {
@@ -4771,7 +4772,7 @@
       ],
       "version": "1.0.15",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-bastion-10s",
-      "downloads": 379,
+      "downloads": 380,
       "cdnHits": 3
     },
     {
@@ -4824,7 +4825,7 @@
       "tags": [],
       "version": "1.8.10",
       "source": "Mimataer/evejs-mod-evejs-xin-shi-li-chuan",
-      "downloads": 694,
+      "downloads": 699,
       "cdnHits": 0
     },
     {
@@ -4977,7 +4978,7 @@
       ],
       "version": "1.9.0",
       "source": "xxxuan42/evejs-mod-evejs-mobile-tractor-enhancement",
-      "downloads": 662,
+      "downloads": 663,
       "cdnHits": 3
     },
     {
@@ -5065,7 +5066,7 @@
       ],
       "version": "1.0.1",
       "source": "ewinted/evejs-mod-evejs-ore-volume-multiplier",
-      "downloads": 94,
+      "downloads": 96,
       "cdnHits": 0
     },
     {
@@ -5177,7 +5178,7 @@
       ],
       "version": "1.0.31",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-shenqi-class",
-      "downloads": 315,
+      "downloads": 316,
       "cdnHits": 0
     },
     {
@@ -5224,7 +5225,7 @@
       ],
       "version": "0.99.3.1",
       "source": "Jason9269/evejs-mod-carrier-lightweight-warships",
-      "downloads": 1020,
+      "downloads": 1030,
       "cdnHits": 3
     },
     {
@@ -5274,7 +5275,7 @@
       ],
       "version": "1.0.1",
       "source": "ewinted/evejs-mod-evejs-mutation-multiplier",
-      "downloads": 103,
+      "downloads": 106,
       "cdnHits": 0
     },
     {
@@ -5384,7 +5385,7 @@
       ],
       "version": "1.0.4",
       "source": "jealous123456789/evejs-mod-chat-edge-lane-fix",
-      "downloads": 656,
+      "downloads": 658,
       "cdnHits": 2
     },
     {
@@ -5448,7 +5449,7 @@
       ],
       "version": "1.1.2",
       "source": "jealous123456789/evejs-mod-evejs-logo-manager",
-      "downloads": 466,
+      "downloads": 467,
       "cdnHits": 0
     },
     {
@@ -5619,7 +5620,7 @@
       ],
       "version": "1.2.5",
       "source": "jealous123456789/evejs-mod-pi-manager",
-      "downloads": 974,
+      "downloads": 975,
       "cdnHits": 2
     },
     {
@@ -5927,7 +5928,7 @@
       ],
       "version": "1.0.33",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-lanjing-class",
-      "downloads": 532,
+      "downloads": 533,
       "cdnHits": 0
     },
     {
@@ -6163,7 +6164,7 @@
       ],
       "version": "1.25.0",
       "source": "xxxuan42/evejs-mod-evejs-jumpdrive-to-star",
-      "downloads": 1048,
+      "downloads": 1049,
       "cdnHits": 2
     },
     {
@@ -6209,7 +6210,7 @@
       ],
       "version": "1.3.9",
       "source": "Mimataer/evejs-mod-evejs-yuan-zheng",
-      "downloads": 1304,
+      "downloads": 1306,
       "cdnHits": 2
     },
     {
@@ -6407,7 +6408,7 @@
       ],
       "version": "1.0.12",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-zhenxing-class",
-      "downloads": 42,
+      "downloads": 45,
       "cdnHits": 0
     },
     {
@@ -6460,14 +6461,14 @@
       ],
       "version": "1.0.40",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-molang-class",
-      "downloads": 601,
+      "downloads": 602,
       "cdnHits": 0
     }
   ],
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "vLAjF+jpzMeC5vPuhPKjEzFKs4NXjjz0EfzkuvuHqNBasTsrHLx//oXcHDtCmQkD4CmhILq/N0+8XqqWr524Ag==",
-    "signedAt": "2026-12-31T04:15:31.772Z"
+    "sig": "EraxwLPoG6TeWrGe6B1PM7kYkNDB2sLpVTx8gek0eHhn1SnxLt5RtbHLpkfrHi9HOI9wDhRxvhKcOO+JLQ+zAw==",
+    "signedAt": "2026-12-31T06:40:59.931Z"
   }
 }
