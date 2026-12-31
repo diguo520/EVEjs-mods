@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1798476718398,
+  "generatedAt": 1798679757147,
   "mods": {
     "belt-respawn-cooldown": {
       "stars": 1,
@@ -378,6 +378,20 @@
         0,
         0,
         0
+      ]
+    },
+    "evejs-moonscan-all": {
+      "stars": 1,
+      "comments": 0,
+      "average": 5,
+      "count": 1,
+      "withText": 0,
+      "histogram": [
+        0,
+        0,
+        0,
+        0,
+        1
       ]
     },
     "evejs-mtu-multi-target": {
@@ -874,6 +888,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "mfsn0blI2cWs0G+BiIT0rfvC/2/q6WQ4KzrsgC9mUzdHIk9cPqp7jg0NlxrtIdgPua/hG4O3hWVjzljhGLoRDw=="
+    "sig": "1HIBQMnWcwE/yf1FhZMr6DoZ+mAQLNekLQBwhqXhRGFVVv0WTIK9Ow4ln/bktNdbszs664/H4e3kpmIo/N9AAg=="
   }
 }
