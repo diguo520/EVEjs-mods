@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2027-01-01T17:54:20.018Z",
+  "publishedAt": "2027-01-01T17:59:03.355Z",
   "mods": [
     {
       "author": {
@@ -420,7 +420,7 @@
       ],
       "version": "1.1.14",
       "source": "diguo520/evejs-mod-evejs-autolockfire",
-      "downloads": 3189,
+      "downloads": 3190,
       "cdnHits": 2
     },
     {
@@ -664,7 +664,7 @@
       "tags": [],
       "version": "0.1.6",
       "source": "MateralCMX/evejs-mod-gm-menu-localization",
-      "downloads": 1319,
+      "downloads": 1320,
       "cdnHits": 2
     },
     {
@@ -1308,7 +1308,7 @@
       "tags": [],
       "version": "0.1.7",
       "source": "MateralCMX/evejs-mod-npc-loot-rules",
-      "downloads": 578,
+      "downloads": 579,
       "cdnHits": 2
     },
     {
@@ -1801,7 +1801,7 @@
       ],
       "version": "1.4.16",
       "source": "jealous123456789/evejs-mod-mission-content-repair",
-      "downloads": 7757,
+      "downloads": 7758,
       "cdnHits": 0
     },
     {
@@ -6615,7 +6615,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "mfGXGoJ/bOLo8HMyqGa39vwS43gQ4175pOIq0RXrR7vi+g2WUt3OK76kAkDOqAMbv7fe3m2z5F2Jy/oxOJTlCA==",
-    "signedAt": "2027-01-01T17:54:20.023Z"
+    "sig": "OocckXefFUkDU7jiryf16vMDd4c16rN2JI1+Of5UJjn2iXgRbpJluAWFLKvH4K8pCWs+h50x/9+V0jRWJPbiAg==",
+    "signedAt": "2027-01-01T17:59:03.365Z"
   }
 }
