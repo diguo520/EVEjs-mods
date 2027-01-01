@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1797143192847,
+  "generatedAt": 1798779623315,
   "sponsors": [
     {
       "id": "sponsor-01",
@@ -343,11 +343,17 @@
       "name": "连科",
       "amount": 18,
       "currency": "CNY"
+    },
+    {
+      "id": "sponsor-58",
+      "name": "*杰",
+      "amount": 168,
+      "currency": "CNY"
     }
   ],
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "rNdHL1L36WfMnyBKddF0bQyhzCQxYIdvxUNq/KKqHU3rkxYoenHTiDWX0AimdzAdrVYIYEZq7B6FlkYjvS3wDQ=="
+    "sig": "v7wNCEwNHCooqsn8vuJac5hAn98MSMDhOvfLT37/hxBtNn7EenOZV0ot1IJa9Rq0KWjFL8JUE2+rwU1T+sdOAQ=="
   }
 }

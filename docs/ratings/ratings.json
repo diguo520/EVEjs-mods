@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1798704073095,
+  "generatedAt": 1798781275434,
   "mods": {
     "belt-respawn-cooldown": {
       "stars": 1,
@@ -17,17 +17,17 @@
       ]
     },
     "better-loot": {
-      "stars": 8,
+      "stars": 9,
       "comments": 0,
       "average": 5,
-      "count": 8,
+      "count": 9,
       "withText": 0,
       "histogram": [
         0,
         0,
         0,
         0,
-        8
+        9
       ]
     },
     "bug-fixes": {
@@ -888,6 +888,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "zc97E7WAqJMaxmKqcfU5fgpAflsv6hV/duSS1Q1elATfm6udxtgV9th5MnI+LbRqNie3JiwyyAKXpRXn9LXLDQ=="
+    "sig": "Jn+S0BoGYiQVoDfdE1Gr/zT6JzUJOWA7FO/fH8jTjBxdalf5nhJBymjZ9eK54VHaJ6T3lvFrvAVDGHrvmY/FBA=="
   }
 }
