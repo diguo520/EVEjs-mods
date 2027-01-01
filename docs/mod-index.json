@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2027-01-01T02:50:41.646Z",
+  "publishedAt": "2027-01-01T02:56:06.793Z",
   "mods": [
     {
       "author": {
@@ -4301,7 +4301,7 @@
         "name": "普罗旺斯煎饼果子"
       },
       "category": "玩法",
-      "changelog": "伴随索迪约掉落更新",
+      "changelog": "伴随补充海盗要塞修改掉落",
       "conflicts": [
         "npc-loot-rules-261028",
         "npc-loot-rules"
@@ -4313,7 +4313,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/jealous123456789/evejs-mod-better-loot/releases/download/v1.1.17/better-loot-1.1.17.zip"
+          "url": "https://github.com/jealous123456789/evejs-mod-better-loot/releases/download/v1.1.18/better-loot-1.1.18.zip"
         }
       ],
       "evejsVersions": [
@@ -4341,7 +4341,7 @@
       ],
       "history": [],
       "id": "better-loot",
-      "publishedAt": "2026-12-28",
+      "publishedAt": "2027-01-01",
       "readme": [
         "普通敌人只掉普通装备、弹药与杂货，不会掉势力、官员或死亡空间装备。空残骸率和件数维持原样。",
         "指挥官掉 1 到 3 件势力装备和势力弹药，装备不重复，不再出现一次掉一整船的情况。",
@@ -4357,14 +4357,14 @@
       ],
       "repo": "https://github.com/jealous123456789/evejs-mod-better-loot",
       "requiresRestart": true,
-      "sha256": "d663a91e8b0f7a8414cb58b2097e4f99cf3fda48d5e717d69c9f83f23c95e05b",
-      "sizeBytes": 603392,
+      "sha256": "885331d6f4dcdbd2b6909afc29b1a19068c7c4b3f8c801415bc3f4318f9c799f",
+      "sizeBytes": 655723,
       "tags": [
         "掉落",
         "平衡",
         "修复"
       ],
-      "version": "1.1.17",
+      "version": "1.1.18",
       "source": "jealous123456789/evejs-mod-better-loot",
       "downloads": 2544,
       "cdnHits": 0
@@ -5225,7 +5225,7 @@
       ],
       "version": "0.99.3.1",
       "source": "Jason9269/evejs-mod-carrier-lightweight-warships",
-      "downloads": 1109,
+      "downloads": 1113,
       "cdnHits": 3
     },
     {
@@ -6468,7 +6468,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "5yrF8e3VhfJnrYjgj54NVEnTY0WfoStoH05T+LK2zC/UfFeneHKx3Nou920GvR9mKurbND+It6wVpFpJ6fhYCw==",
-    "signedAt": "2027-01-01T02:50:41.654Z"
+    "sig": "rZ/XQBsLwQwjW96A8kXYseOs99QPsPFfbIUZFDdYu/wR5JZwtERYCiv+zWldmDmpSx/TMjlhsQruPezh3LCYCQ==",
+    "signedAt": "2027-01-01T02:56:06.802Z"
   }
 }
