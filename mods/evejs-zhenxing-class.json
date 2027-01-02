@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-zhenxing-class/releases/download/v1.0.12/evejs-zhenxing-class-1.0.12.zip"
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-zhenxing-class/releases/download/v1.0.14/evejs-zhenxing-class-1.0.14.zip"
     }
   ],
   "id": "evejs-zhenxing-class",
-  "publishedAt": "2026-12-29",
+  "publishedAt": "2027-01-02",
   "schemaVersion": 1,
-  "sha256": "4c2c70bd5e409158e4360c67f077abb105751ae87adc9444549f67f058e3918b",
-  "sizeBytes": 96672,
+  "sha256": "1eca9339f4ed4f276bb75249948fa24f3eecaff3ba652ff040cae16413a0ddce",
+  "sizeBytes": 100806,
   "source": "moyuxitypebigFatfish/evejs-mod-evejs-zhenxing-class",
-  "submittedAt": "2026-12-29T09:41:57.545Z",
-  "version": "1.0.12"
+  "submittedAt": "2027-01-02T11:33:22.191Z",
+  "version": "1.0.14"
 }
