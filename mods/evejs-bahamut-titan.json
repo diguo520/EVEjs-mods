@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-bahamut-titan/releases/download/v1.0.60/evejs-bahamut-titan-1.0.60.zip"
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-bahamut-titan/releases/download/v1.0.62/evejs-bahamut-titan-1.0.62.zip"
     }
   ],
   "id": "evejs-bahamut-titan",
-  "publishedAt": "2026-12-29",
+  "publishedAt": "2027-01-02",
   "schemaVersion": 1,
-  "sha256": "766794a2718617d1eab8a8e91c0fe97b321f960ec36d4ac9239e2109b27de1cb",
-  "sizeBytes": 636746,
+  "sha256": "8800eb4b72d95e93e6d238d309caec34d328807a8f3d989bf78e16ecc4030bf4",
+  "sizeBytes": 640807,
   "source": "moyuxitypebigFatfish/evejs-mod-evejs-bahamut-titan",
-  "submittedAt": "2026-12-29T09:35:32.691Z",
-  "version": "1.0.60"
+  "submittedAt": "2027-01-02T11:28:31.644Z",
+  "version": "1.0.62"
 }
