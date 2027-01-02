@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2027-01-02T01:29:51.995Z",
+  "publishedAt": "2027-01-02T01:32:49.586Z",
   "mods": [
     {
       "author": {
@@ -4446,7 +4446,7 @@
         "name": "普罗旺斯煎饼果子"
       },
       "category": "玩法",
-      "changelog": "伴随补充海盗要塞修改掉落",
+      "changelog": "根据海盗要塞及索迪约调整掉落",
       "conflicts": [
         "npc-loot-rules-261028",
         "npc-loot-rules"
@@ -4458,7 +4458,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/jealous123456789/evejs-mod-better-loot/releases/download/v1.1.18/better-loot-1.1.18.zip"
+          "url": "https://github.com/jealous123456789/evejs-mod-better-loot/releases/download/v1.1.19/better-loot-1.1.19.zip"
         }
       ],
       "evejsVersions": [
@@ -4486,7 +4486,7 @@
       ],
       "history": [],
       "id": "better-loot",
-      "publishedAt": "2027-01-01",
+      "publishedAt": "2027-01-02",
       "readme": [
         "普通敌人只掉普通装备、弹药与杂货，不会掉势力、官员或死亡空间装备。空残骸率和件数维持原样。",
         "指挥官掉 1 到 3 件势力装备和势力弹药，装备不重复，不再出现一次掉一整船的情况。",
@@ -4502,14 +4502,14 @@
       ],
       "repo": "https://github.com/jealous123456789/evejs-mod-better-loot",
       "requiresRestart": true,
-      "sha256": "885331d6f4dcdbd2b6909afc29b1a19068c7c4b3f8c801415bc3f4318f9c799f",
-      "sizeBytes": 655723,
+      "sha256": "f78a7d52942da5577546f2d5c132cfbb573be58a2bbd2cf3c4813b20ff6309a1",
+      "sizeBytes": 655923,
       "tags": [
         "掉落",
         "平衡",
         "修复"
       ],
-      "version": "1.1.18",
+      "version": "1.1.19",
       "source": "jealous123456789/evejs-mod-better-loot",
       "downloads": 2633,
       "cdnHits": 0
@@ -6615,7 +6615,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "qp47uaSOQ/EQro8ftectJ7mSvqlO6TpnR1DH9MJWBEAuYdS8KX4MINjQlAXSh6o7nPH3zqqiEomzH8nxAN9DCQ==",
-    "signedAt": "2027-01-02T01:29:52.003Z"
+    "sig": "RcfuzQJdjRMf0uDgshofYJweGYYE2n9Nq/l38jYdoFL25Zzbr6KF8mKRHJVWWPRZQeCQyJUMKN3321xLvyIqBA==",
+    "signedAt": "2027-01-02T01:32:49.595Z"
   }
 }
