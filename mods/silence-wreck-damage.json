@@ -1,0 +1,24 @@
+{
+  "author": {
+    "id": "au-my4wkueapryk",
+    "keyId": "e45482691165",
+    "name": "茕语默立"
+  },
+  "displayName": "残骸伤害提示屏蔽",
+  "downloadParts": null,
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/PhysicXer/evejs-mod-silence-wreck-damage/releases/download/v1.0.0/silence-wreck-damage-1.0.0.zip"
+    }
+  ],
+  "id": "silence-wreck-damage",
+  "publishedAt": "2027-01-02",
+  "schemaVersion": 1,
+  "sha256": "bbf0ad7eb2618a3f54e3bed156134e03681b35af85229a1833915b398a733832",
+  "sizeBytes": 12049,
+  "source": "PhysicXer/evejs-mod-silence-wreck-damage",
+  "submittedAt": "2027-01-02T13:47:41.038Z",
+  "version": "1.0.0"
+}
