@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2027-01-02T11:42:33.184Z",
+  "publishedAt": "2027-01-02T12:48:55.698Z",
   "mods": [
     {
       "author": {
@@ -328,7 +328,7 @@
       ],
       "version": "2.0.0",
       "source": "STSRFF/evejs-mod-evejs-ded910-expedition",
-      "downloads": 8,
+      "downloads": 9,
       "cdnHits": 2
     },
     {
@@ -827,7 +827,7 @@
       ],
       "banner": "shots/Banner/banner.jpg",
       "source": "xuenaimiao/evejs-mod-evejs-faction-sim",
-      "downloads": 2912,
+      "downloads": 2914,
       "cdnHits": 3333
     },
     {
@@ -888,7 +888,7 @@
       ],
       "version": "1.1.2",
       "source": "fengkuangtm/evejs-mod-evejs-faction-sim-fork",
-      "downloads": 1370,
+      "downloads": 1371,
       "cdnHits": 0
     },
     {
@@ -1487,7 +1487,7 @@
       ],
       "version": "1.0.31",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-wanxiang-class",
-      "downloads": 426,
+      "downloads": 430,
       "cdnHits": 3
     },
     {
@@ -1801,7 +1801,7 @@
       ],
       "version": "1.4.17",
       "source": "jealous123456789/evejs-mod-mission-content-repair",
-      "downloads": 7929,
+      "downloads": 7941,
       "cdnHits": 0
     },
     {
@@ -2249,7 +2249,7 @@
       ],
       "version": "1.2.40",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class",
-      "downloads": 353,
+      "downloads": 357,
       "cdnHits": 0
     },
     {
@@ -2777,7 +2777,7 @@
       ],
       "version": "2.5.15",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory",
-      "downloads": 1380,
+      "downloads": 1391,
       "cdnHits": 2
     },
     {
@@ -2972,7 +2972,7 @@
       ],
       "version": "1.9.0",
       "source": "xxxuan42/evejs-mod-evejs-missile-retarget",
-      "downloads": 675,
+      "downloads": 676,
       "cdnHits": 2
     },
     {
@@ -3240,7 +3240,7 @@
       ],
       "version": "1.0.62",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-bahamut-titan",
-      "downloads": 329,
+      "downloads": 336,
       "cdnHits": 0
     },
     {
@@ -3915,7 +3915,7 @@
       ],
       "version": "1.1.0",
       "source": "xxxuan42/evejs-mod-evejs-fleet30-mobile",
-      "downloads": 21,
+      "downloads": 23,
       "cdnHits": 0
     },
     {
@@ -4511,7 +4511,7 @@
       ],
       "version": "1.1.19",
       "source": "jealous123456789/evejs-mod-better-loot",
-      "downloads": 2701,
+      "downloads": 2705,
       "cdnHits": 0
     },
     {
@@ -4970,7 +4970,7 @@
       "tags": [],
       "version": "1.8.10",
       "source": "Mimataer/evejs-mod-evejs-xin-shi-li-chuan",
-      "downloads": 716,
+      "downloads": 720,
       "cdnHits": 0
     },
     {
@@ -5325,7 +5325,7 @@
       ],
       "version": "1.0.33",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-shenqi-class",
-      "downloads": 344,
+      "downloads": 351,
       "cdnHits": 0
     },
     {
@@ -5372,7 +5372,7 @@
       ],
       "version": "0.99.3.1",
       "source": "Jason9269/evejs-mod-carrier-lightweight-warships",
-      "downloads": 1289,
+      "downloads": 1292,
       "cdnHits": 3
     },
     {
@@ -5927,7 +5927,7 @@
       ],
       "version": "0.2.17",
       "source": "wbllm99199/evejs-mod-ship-fighter-conversion",
-      "downloads": 352,
+      "downloads": 353,
       "cdnHits": 0
     },
     {
@@ -6075,7 +6075,7 @@
       ],
       "version": "1.0.35",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-lanjing-class",
-      "downloads": 558,
+      "downloads": 565,
       "cdnHits": 0
     },
     {
@@ -6506,7 +6506,7 @@
       ],
       "version": "2.9.0",
       "source": "wbllm99199/evejs-mod-fighter-auto-engage",
-      "downloads": 511,
+      "downloads": 512,
       "cdnHits": 3
     },
     {
@@ -6555,7 +6555,7 @@
       ],
       "version": "1.0.14",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-zhenxing-class",
-      "downloads": 79,
+      "downloads": 83,
       "cdnHits": 0
     },
     {
@@ -6608,14 +6608,14 @@
       ],
       "version": "1.0.42",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-molang-class",
-      "downloads": 626,
+      "downloads": 631,
       "cdnHits": 0
     }
   ],
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "9B4xswFuvb9Gi/M9CTX1oyPSwR5QFRQYGEvxjgO3ijvYnzDRS2qzcuoqJ5tddhtUvy+b1DyQoHYQH4Ab/h+UDQ==",
-    "signedAt": "2027-01-02T11:42:33.188Z"
+    "sig": "CeH7x3eD0blpK2rKD3FL/SBGJGChX4iAuTWzI56gL6stUKZ8BZZRIM0oLAcmGuZtUjinKFSB9yp09c4X83JWBg==",
+    "signedAt": "2027-01-02T12:48:55.707Z"
   }
 }
