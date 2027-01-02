@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2027-01-02T11:38:06.027Z",
+  "publishedAt": "2027-01-02T11:42:33.184Z",
   "mods": [
     {
       "author": {
@@ -1487,7 +1487,7 @@
       ],
       "version": "1.0.31",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-wanxiang-class",
-      "downloads": 425,
+      "downloads": 426,
       "cdnHits": 3
     },
     {
@@ -2249,7 +2249,7 @@
       ],
       "version": "1.2.40",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class",
-      "downloads": 352,
+      "downloads": 353,
       "cdnHits": 0
     },
     {
@@ -6615,7 +6615,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "uMLqvfkoebXMPq65oGVN3K/Rj2tk+YeFA9bPsB0lLlsxfvYx52YJpGhXZYvWR9bF79AEWQW7HltXb9aYtcIDAw==",
-    "signedAt": "2027-01-02T11:38:06.036Z"
+    "sig": "9B4xswFuvb9Gi/M9CTX1oyPSwR5QFRQYGEvxjgO3ijvYnzDRS2qzcuoqJ5tddhtUvy+b1DyQoHYQH4Ab/h+UDQ==",
+    "signedAt": "2027-01-02T11:42:33.188Z"
   }
 }
