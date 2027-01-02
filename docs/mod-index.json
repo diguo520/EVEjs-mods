@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2027-01-02T12:48:55.698Z",
+  "publishedAt": "2027-01-02T13:51:38.877Z",
   "mods": [
     {
       "author": {
@@ -420,7 +420,7 @@
       ],
       "version": "1.1.14",
       "source": "diguo520/evejs-mod-evejs-autolockfire",
-      "downloads": 3200,
+      "downloads": 3203,
       "cdnHits": 2
     },
     {
@@ -888,7 +888,7 @@
       ],
       "version": "1.1.2",
       "source": "fengkuangtm/evejs-mod-evejs-faction-sim-fork",
-      "downloads": 1371,
+      "downloads": 1375,
       "cdnHits": 0
     },
     {
@@ -1487,7 +1487,7 @@
       ],
       "version": "1.0.31",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-wanxiang-class",
-      "downloads": 430,
+      "downloads": 433,
       "cdnHits": 3
     },
     {
@@ -1801,7 +1801,7 @@
       ],
       "version": "1.4.17",
       "source": "jealous123456789/evejs-mod-mission-content-repair",
-      "downloads": 7941,
+      "downloads": 7946,
       "cdnHits": 0
     },
     {
@@ -2249,7 +2249,7 @@
       ],
       "version": "1.2.40",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class",
-      "downloads": 357,
+      "downloads": 360,
       "cdnHits": 0
     },
     {
@@ -2341,7 +2341,7 @@
       ],
       "version": "1.3.0",
       "source": "xxxuan42/evejs-mod-evejs-moonscan-all",
-      "downloads": 841,
+      "downloads": 842,
       "cdnHits": 0
     },
     {
@@ -2486,7 +2486,7 @@
       ],
       "version": "1.1.12",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-jita-xl-deploy",
-      "downloads": 333,
+      "downloads": 334,
       "cdnHits": 0
     },
     {
@@ -2533,7 +2533,7 @@
       ],
       "version": "1.1.2",
       "source": "xxxuan42/evejs-mod-serenity-structure-skins",
-      "downloads": 289,
+      "downloads": 291,
       "cdnHits": 3
     },
     {
@@ -2777,7 +2777,7 @@
       ],
       "version": "2.5.15",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory",
-      "downloads": 1391,
+      "downloads": 1402,
       "cdnHits": 2
     },
     {
@@ -3240,7 +3240,7 @@
       ],
       "version": "1.0.62",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-bahamut-titan",
-      "downloads": 336,
+      "downloads": 338,
       "cdnHits": 0
     },
     {
@@ -4511,7 +4511,7 @@
       ],
       "version": "1.1.19",
       "source": "jealous123456789/evejs-mod-better-loot",
-      "downloads": 2705,
+      "downloads": 2708,
       "cdnHits": 0
     },
     {
@@ -4618,7 +4618,7 @@
       ],
       "version": "1.0.1",
       "source": "HotshotGOGOGO/evejs-mod-evejs-moon-ore-belt-grade",
-      "downloads": 191,
+      "downloads": 192,
       "cdnHits": 0
     },
     {
@@ -4711,7 +4711,7 @@
       ],
       "version": "1.0.5",
       "source": "xuejiurong-art/evejs-mod-server-text-zh",
-      "downloads": 542,
+      "downloads": 545,
       "cdnHits": 0
     },
     {
@@ -4872,6 +4872,50 @@
     },
     {
       "author": {
+        "id": "au-my4wkueapryk",
+        "keyId": "e45482691165",
+        "name": "茕语默立"
+      },
+      "category": "工具",
+      "changelog": "取消残骸伤害提示，降低性能开销",
+      "conflicts": [],
+      "delisted": false,
+      "description": "纯服务端过滤：立体炸弹等武器击中残骸时不再生成伤害提示。舰船/建筑伤害提示、实际伤害、击毁记录、掉落不受影响。",
+      "displayName": "残骸伤害提示屏蔽",
+      "downloadUrls": [
+        {
+          "mirror": "github",
+          "priority": 1,
+          "url": "https://github.com/PhysicXer/evejs-mod-silence-wreck-damage/releases/download/v1.0.0/silence-wreck-damage-1.0.0.zip"
+        }
+      ],
+      "evejsVersions": [
+        "261130.x"
+      ],
+      "featured": false,
+      "highlights": [],
+      "history": [],
+      "id": "silence-wreck-damage",
+      "publishedAt": "2027-01-02",
+      "readme": [
+        "纯服务端 EVEJsLauncher 模组：当伤害消息的目标是残骸（entity.kind = \"wreck\"）时，不再调用伤害提示通知。"
+      ],
+      "repo": "https://github.com/PhysicXer/evejs-mod-silence-wreck-damage",
+      "requiresRestart": true,
+      "sha256": "bbf0ad7eb2618a3f54e3bed156134e03681b35af85229a1833915b398a733832",
+      "sizeBytes": 12049,
+      "tags": [
+        "残骸",
+        "伤害提示",
+        "界面清理"
+      ],
+      "version": "1.0.0",
+      "source": "PhysicXer/evejs-mod-silence-wreck-damage",
+      "downloads": 0,
+      "cdnHits": 0
+    },
+    {
+      "author": {
         "id": "au-mwxs4qg1v75i",
         "keyId": "8596438f3c87",
         "name": "神秘大肥鱼"
@@ -4917,7 +4961,7 @@
       ],
       "version": "1.0.15",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-bastion-10s",
-      "downloads": 391,
+      "downloads": 392,
       "cdnHits": 3
     },
     {
@@ -5325,7 +5369,7 @@
       ],
       "version": "1.0.33",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-shenqi-class",
-      "downloads": 351,
+      "downloads": 352,
       "cdnHits": 0
     },
     {
@@ -5372,7 +5416,7 @@
       ],
       "version": "0.99.3.1",
       "source": "Jason9269/evejs-mod-carrier-lightweight-warships",
-      "downloads": 1292,
+      "downloads": 1293,
       "cdnHits": 3
     },
     {
@@ -5596,7 +5640,7 @@
       ],
       "version": "1.1.2",
       "source": "jealous123456789/evejs-mod-evejs-logo-manager",
-      "downloads": 475,
+      "downloads": 476,
       "cdnHits": 0
     },
     {
@@ -6075,7 +6119,7 @@
       ],
       "version": "1.0.35",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-lanjing-class",
-      "downloads": 565,
+      "downloads": 567,
       "cdnHits": 0
     },
     {
@@ -6402,7 +6446,7 @@
       ],
       "version": "1.0.4",
       "source": "kokoandqiong/evejs-mod-evejs-tie-qi-zhong-wu-shang-hai-xiu-fu",
-      "downloads": 497,
+      "downloads": 498,
       "cdnHits": 2
     },
     {
@@ -6506,7 +6550,7 @@
       ],
       "version": "2.9.0",
       "source": "wbllm99199/evejs-mod-fighter-auto-engage",
-      "downloads": 512,
+      "downloads": 514,
       "cdnHits": 3
     },
     {
@@ -6555,7 +6599,7 @@
       ],
       "version": "1.0.14",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-zhenxing-class",
-      "downloads": 83,
+      "downloads": 84,
       "cdnHits": 0
     },
     {
@@ -6608,14 +6652,14 @@
       ],
       "version": "1.0.42",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-molang-class",
-      "downloads": 631,
+      "downloads": 632,
       "cdnHits": 0
     }
   ],
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "CeH7x3eD0blpK2rKD3FL/SBGJGChX4iAuTWzI56gL6stUKZ8BZZRIM0oLAcmGuZtUjinKFSB9yp09c4X83JWBg==",
-    "signedAt": "2027-01-02T12:48:55.707Z"
+    "sig": "eq6cG5TGzJzZOD8tFwJLVQvKImXeHbIh1CzeFIREGRAL1eYB+eL6Faa2Yi0pgq/IRqPycUXwhBPUwnoMj9pDBw==",
+    "signedAt": "2027-01-02T13:51:38.885Z"
   }
 }
